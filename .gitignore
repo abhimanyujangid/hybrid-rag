@@ -1,0 +1,10 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+data/chunks.jsonl
+data/bm25_index.*
+data/vector_store/
+.DS_Store
+tasks/
+

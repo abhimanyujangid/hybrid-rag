@@ -1,0 +1,25 @@
+"""Central settings. Values come from .env, falling back to the defaults below."""
+from pydantic_settings import BaseSettings, SettingsConfigDict
+
+
+class Settings(BaseSettings):
+    # Models (kept in config because model names go out of date quickly)
+    llm_model: str = ""
+    embedding_model: str = ""
+
+    # Chunking
+    chunk_size: int = 500
+    chunk_overlap: int = 75
+
+    # Retrieval
+    dense_top_k: int = 20
+    bm25_top_k: int = 20
+    final_top_k: int = 5
+    rrf_k: int = 60
+    reranker_enabled: bool = False
+
+    # Read from .env; ignore unknown keys instead of raising an error
+    model_config = SettingsConfigDict(env_file=".env", extra="ignore")
+
+
+settings = Settings()

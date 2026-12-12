@@ -1,23 +1,23 @@
 [
   {
     "id": "h01",
-    "question": "How is BackgroundTask (without s) different from BackgroundTasks?",
-    "expected_doc": "tutorial_background-tasks.md",
-    "expected_section_or_quote": "avoid accidentally importing the alternative `BackgroundTask` (without the `s` at the end)",
+    "question": "Why is `check_same_thread` set to `False`?",
+    "expected_doc": "tutorial_sql-databases.md",
+    "expected_section_or_quote": "Using `check_same_thread=False` allows FastAPI to use the same SQLite database in different threads.",
     "type": "exact_id"
   },
   {
     "id": "h02",
-    "question": "What does app.frontend() use underneath?",
-    "expected_doc": "tutorial_static-files.md",
-    "expected_section_or_quote": "`app.frontend()` uses `StaticFiles` underneath",
+    "question": "What is `openapi_extra` for?",
+    "expected_doc": "advanced_path-operation-advanced-configuration.md",
+    "expected_section_or_quote": "for a *path operation* using the parameter `openapi_extra`.",
     "type": "exact_id"
   },
   {
     "id": "h03",
-    "question": "Which UploadFile attribute holds the MIME type?",
-    "expected_doc": "tutorial_request-files.md",
-    "expected_section_or_quote": "`content_type`: A `str` with the content type",
+    "question": "What does `root_path_in_servers=False` stop?",
+    "expected_doc": "advanced_behind-a-proxy.md",
+    "expected_section_or_quote": "to include an automatic server using the `root_path`, you can use the parameter `root_path_in_servers=False`",
     "type": "exact_id"
   },
   {
@@ -36,30 +36,30 @@
   },
   {
     "id": "h06",
-    "question": "How do I make my service use every CPU on the machine?",
-    "expected_doc": "deployment_server-workers.md",
-    "expected_section_or_quote": "to take advantage of **multiple cores** and to be able to handle more requests",
+    "question": "Can I keep an older site built with a different Python web framework running inside the new app?",
+    "expected_doc": "advanced_wsgi.md",
+    "expected_section_or_quote": "you can use the `WSGIMiddleware` and use it to wrap your WSGI application",
     "type": "paraphrase"
   },
   {
     "id": "h07",
-    "question": "In a yield dependency, what does wrapping it in try/finally guarantee?",
+    "question": "What does adding `finally` after a `try` guarantee for cleanup code?",
     "expected_doc": "tutorial_dependencies_dependencies-with-yield.md",
     "expected_section_or_quote": "make sure the exit steps are executed, no matter if there was an exception or not",
     "type": "mixed"
   },
   {
     "id": "h08",
-    "question": "When do I need root_path with a proxy that serves my app under /api/v1?",
-    "expected_doc": "advanced_behind-a-proxy.md",
-    "expected_section_or_quote": "You could have a proxy that adds a path prefix to your application.",
+    "question": "Why is `Strawberry` the recommended pick?",
+    "expected_doc": "how-to_graphql.md",
+    "expected_section_or_quote": "it has the design closest to **FastAPI's** design",
     "type": "mixed"
   },
   {
     "id": "h09",
-    "question": "If a user edits the expiry inside a JWT, will the server notice?",
-    "expected_doc": "tutorial_security_oauth2-jwt.md",
-    "expected_section_or_quote": "tried to modify the token to change the expiration, you would be able to discover it",
+    "question": "What can `Security` receive that `Depends` cannot?",
+    "expected_doc": "advanced_security_oauth2-scopes.md",
+    "expected_section_or_quote": "`Security` also receives a parameter `scopes` with a list of scopes (strings).",
     "type": "mixed"
   },
   {

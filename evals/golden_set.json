@@ -22,42 +22,42 @@
   },
   {
     "id": "q04",
-    "question": "Which package must be installed to use TestClient?",
-    "expected_doc": "tutorial_testing.md",
-    "expected_section_or_quote": "To use `TestClient`, first install [`httpx`]",
+    "question": "What is the default value of `max_fields`?",
+    "expected_doc": "advanced_request-body-limits.md",
+    "expected_section_or_quote": "`max_fields` sets the maximum number of text fields. The default is 1,000.",
     "type": "exact_id"
   },
   {
     "id": "q05",
-    "question": "What does the convert_underscores parameter of Header control?",
-    "expected_doc": "tutorial_header-params.md",
-    "expected_section_or_quote": "set the parameter `convert_underscores` of `Header` to `False`",
+    "question": "What kind of input does `secrets.compare_digest()` need?",
+    "expected_doc": "advanced_security_http-basic-auth.md",
+    "expected_section_or_quote": "`secrets.compare_digest()` needs to take `bytes` or a `str` that only contains ASCII characters",
     "type": "exact_id"
   },
   {
     "id": "q06",
-    "question": "Which package is required before using UploadFile and File?",
-    "expected_doc": "tutorial_request-files.md",
-    "expected_section_or_quote": "first install [`python-multipart`]",
+    "question": "How do I turn off `deepLinking`?",
+    "expected_doc": "how-to_configure-swagger-ui.md",
+    "expected_section_or_quote": "to disable `deepLinking` you could pass these settings to `swagger_ui_parameters`",
     "type": "exact_id"
   },
   {
     "id": "q07",
-    "question": "What values does the --forwarded-allow-ips option take?",
-    "expected_doc": "advanced_behind-a-proxy.md",
-    "expected_section_or_quote": "pass the IP addresses that should be trusted to read those forwarded headers",
+    "question": "What must every entry in `openapi_tags` contain?",
+    "expected_doc": "tutorial_metadata.md",
+    "expected_section_or_quote": "`name` (**required**): a `str` with the same tag name you use in the `tags` parameter",
     "type": "exact_id"
   },
   {
     "id": "q08",
-    "question": "What does the --workers option do?",
-    "expected_doc": "deployment_server-workers.md",
-    "expected_section_or_quote": "You can start multiple workers with the `--workers` command line option",
+    "question": "What is `MockTransport` used for?",
+    "expected_doc": "advanced_testing-lifespan.md",
+    "expected_section_or_quote": "Give the app's HTTP client a `MockTransport` that calls `github_response()` for each outgoing request.",
     "type": "exact_id"
   },
   {
     "id": "q09",
-    "question": "When do I need pyjwt?",
+    "question": "What do I need to install to sign tokens with ECDSA?",
     "expected_doc": "tutorial_security_oauth2-jwt.md",
     "expected_section_or_quote": "you should install the cryptography library dependency `pyjwt[crypto]`",
     "type": "exact_id"
@@ -71,16 +71,16 @@
   },
   {
     "id": "q11",
-    "question": "What does Depends(get_http_client, scope=\"lifespan\") do?",
-    "expected_doc": "tutorial_dependencies_dependencies-with-yield.md",
-    "expected_section_or_quote": "FastAPI calls the dependency once at startup, shares the client across requests",
+    "question": "Why is `__name__ == \"__main__\"` used?",
+    "expected_doc": "tutorial_debugging.md",
+    "expected_section_or_quote": "The main purpose of the `__name__ == \"__main__\"` is to have some code that is executed when your file is called with:",
     "type": "exact_id"
   },
   {
     "id": "q12",
-    "question": "What is response_model=None used for?",
-    "expected_doc": "tutorial_response-model.md",
-    "expected_section_or_quote": "`response_model=None` to disable creating a response model",
+    "question": "Why must `/users/me` be declared before `/users/{user_id}`?",
+    "expected_doc": "tutorial_path-params.md",
+    "expected_section_or_quote": "Because *path operations* are evaluated in order, you need to make sure that the path for `/users/me` is declared before",
     "type": "exact_id"
   },
   {
@@ -106,9 +106,9 @@
   },
   {
     "id": "q16",
-    "question": "How can I open a database connection for one call and be sure it gets closed later?",
-    "expected_doc": "tutorial_dependencies_dependencies-with-yield.md",
-    "expected_section_or_quote": "create a database session and close it after finishing",
+    "question": "How do I change just one attribute of a saved record and leave the rest alone?",
+    "expected_doc": "tutorial_body-updates.md",
+    "expected_section_or_quote": "operation to *partially* update data.",
     "type": "paraphrase"
   },
   {
@@ -127,16 +127,16 @@
   },
   {
     "id": "q19",
-    "question": "Why should I avoid keeping users' raw passwords in storage?",
-    "expected_doc": "tutorial_security_oauth2-jwt.md",
-    "expected_section_or_quote": "the thief won't have your users' plaintext passwords, only the hashes",
+    "question": "How do I stop someone from sending an enormous payload to my server?",
+    "expected_doc": "advanced_request-body-limits.md",
+    "expected_section_or_quote": "You can set `max_body_size` in bytes when you create your `FastAPI` app.",
     "type": "paraphrase"
   },
   {
     "id": "q20",
-    "question": "How are huge video uploads accepted without filling up RAM?",
-    "expected_doc": "tutorial_request-files.md",
-    "expected_section_or_quote": "A file stored in memory up to a maximum size limit, and after passing this limit it will be stored on disk.",
+    "question": "How do I send back a web page built from a file with placeholders filled in?",
+    "expected_doc": "advanced_templates.md",
+    "expected_section_or_quote": "to render and return a `TemplateResponse`, pass the name of the template",
     "type": "paraphrase"
   },
   {
@@ -155,9 +155,9 @@
   },
   {
     "id": "q23",
-    "question": "Where should secret keys and database logins live instead of in the source code?",
-    "expected_doc": "advanced_settings.md",
-    "expected_section_or_quote": "provide them in environment variables that are read by the application",
+    "question": "How could a website I merely visit send commands to an API running on my own laptop?",
+    "expected_doc": "advanced_strict-content-type.md",
+    "expected_section_or_quote": "that malicious website sends requests using `fetch()` with a `Blob` body to the local API",
     "type": "paraphrase"
   },
   {
@@ -176,79 +176,79 @@
   },
   {
     "id": "q26",
-    "question": "How do I receive an X-Token header that the client sends more than once?",
+    "question": "How do I receive an `X-Token` value that the client sends twice?",
     "expected_doc": "tutorial_header-params.md",
     "expected_section_or_quote": "You will receive all the values from the duplicate header as a Python `list`.",
     "type": "mixed"
   },
   {
     "id": "q27",
-    "question": "Why do Cookie parameters fail when I press Execute in /docs?",
-    "expected_doc": "tutorial_cookie-params.md",
-    "expected_section_or_quote": "because the docs UI works with **JavaScript**, the cookies won't be sent",
+    "question": "Why did saving an item with `PUT` change `tax` back to `10.5`?",
+    "expected_doc": "tutorial_body-updates.md",
+    "expected_section_or_quote": "the input model would take the default value of `\"tax\": 10.5`",
     "type": "mixed"
   },
   {
     "id": "q28",
-    "question": "What should I raise instead of HTTPException inside a WebSocket endpoint?",
+    "question": "What should I raise instead of `HTTPException` inside a live two-way connection?",
     "expected_doc": "advanced_websockets.md",
     "expected_section_or_quote": "instead we raise a `WebSocketException`",
     "type": "mixed"
   },
   {
     "id": "q29",
-    "question": "Which status_code fits an endpoint that has nothing to send back?",
+    "question": "Can a `204` reply carry any body?",
     "expected_doc": "tutorial_response-status-code.md",
-    "expected_section_or_quote": "A special case is `204`, \"No Content\".",
+    "expected_section_or_quote": "and so the response must not have a body.",
     "type": "mixed"
   },
   {
     "id": "q30",
-    "question": "If I set both a return annotation and response_model, which one wins?",
-    "expected_doc": "tutorial_response-model.md",
-    "expected_section_or_quote": "the `response_model` will take priority",
+    "question": "How do I make `/docs` and `/redoc` disappear using only an environment variable?",
+    "expected_doc": "how-to_conditional-openapi.md",
+    "expected_section_or_quote": "by setting the environment variable `OPENAPI_URL` to the empty string",
     "type": "mixed"
   },
   {
     "id": "q31",
-    "question": "The browser cannot see my custom X- header. Which CORS setting fixes it?",
-    "expected_doc": "tutorial_middleware.md",
-    "expected_section_or_quote": "using the parameter `expose_headers`",
+    "question": "What are `skip` and `limit` when the URL leaves them out?",
+    "expected_doc": "tutorial_query-params.md",
+    "expected_section_or_quote": "In the example above they have default values of `skip=0` and `limit=10`.",
     "type": "mixed"
   },
   {
     "id": "q32",
-    "question": "How do I cap the q query parameter at 50 characters using Annotated?",
+    "question": "How do I cap `q` at 50 characters with `Annotated`?",
     "expected_doc": "tutorial_query-params-str-validations.md",
     "expected_section_or_quote": "set the parameter `max_length` to `50`",
     "type": "mixed"
   },
   {
     "id": "q33",
-    "question": "How is mounting StaticFiles different from including an APIRouter?",
-    "expected_doc": "tutorial_static-files.md",
-    "expected_section_or_quote": "This is different from using an `APIRouter` as a mounted application is completely independent.",
+    "question": "How do I change the colour theme for code blocks with `syntaxHighlight`?",
+    "expected_doc": "how-to_configure-swagger-ui.md",
+    "expected_section_or_quote": "set the syntax highlighting theme with the key `\"syntaxHighlight.theme\"`",
     "type": "mixed"
   },
   {
     "id": "q34",
-    "question": "Behind my proxy, redirects point to http://localhost. Which option makes them use the public https address?",
-    "expected_doc": "advanced_behind-a-proxy.md",
-    "expected_section_or_quote": "before setting the *CLI Option* `--forwarded-allow-ips` it could redirect to `http://localhost:8000/items/`",
+    "question": "Can the `detail` of an `HTTPException` be a `dict`?",
+    "expected_doc": "tutorial_handling-errors.md",
+    "expected_section_or_quote": "you can pass any value that can be converted to JSON as the parameter `detail`, not only `str`.",
     "type": "mixed"
   },
   {
     "id": "q35",
-    "question": "Why does my numeric env var arrive as text, before BaseSettings converts it?",
-    "expected_doc": "advanced_settings.md",
-    "expected_section_or_quote": "any value read in Python from an environment variable will be a `str`",
+    "question": "What does a `timedelta` turn into in a response?",
+    "expected_doc": "tutorial_extra-data-types.md",
+    "expected_section_or_quote": "will be represented as a `float` of total seconds.",
     "type": "mixed"
   },
   {
     "id": "q36",
-    "question": "Should my test_ functions be async def when I use TestClient?",
-    "expected_doc": "tutorial_testing.md",
-    "expected_section_or_quote": "the testing functions are normal `def`, not `async def`",
+    "question": "What is an `A record` needed for?",
+    "expected_doc": "deployment_https.md",
+    "expected_section_or_quote": "configure a record (an \"`A record`\") to point **your domain** to the public **IP address of your server**.",
     "type": "mixed"
   },
   {

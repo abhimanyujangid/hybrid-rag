@@ -1,0 +1,282 @@
+[
+  {
+    "id": "q01",
+    "question": "Which method do I call on a BackgroundTasks object to register a task?",
+    "expected_doc": "tutorial_background-tasks.md",
+    "expected_section_or_quote": "with the method `.add_task()`",
+    "type": "exact_id"
+  },
+  {
+    "id": "q02",
+    "question": "What is the default value of allow_methods in CORSMiddleware?",
+    "expected_doc": "tutorial_cors.md",
+    "expected_section_or_quote": "should be allowed for cross-origin requests. Defaults to `['GET']`.",
+    "type": "exact_id"
+  },
+  {
+    "id": "q03",
+    "question": "What does allow_credentials default to?",
+    "expected_doc": "tutorial_cors.md",
+    "expected_section_or_quote": "cookies should be supported for cross-origin requests. Defaults to `False`.",
+    "type": "exact_id"
+  },
+  {
+    "id": "q04",
+    "question": "Which package must be installed to use TestClient?",
+    "expected_doc": "tutorial_testing.md",
+    "expected_section_or_quote": "To use `TestClient`, first install [`httpx`]",
+    "type": "exact_id"
+  },
+  {
+    "id": "q05",
+    "question": "What does the convert_underscores parameter of Header control?",
+    "expected_doc": "tutorial_header-params.md",
+    "expected_section_or_quote": "set the parameter `convert_underscores` of `Header` to `False`",
+    "type": "exact_id"
+  },
+  {
+    "id": "q06",
+    "question": "Which package is required before using UploadFile and File?",
+    "expected_doc": "tutorial_request-files.md",
+    "expected_section_or_quote": "first install [`python-multipart`]",
+    "type": "exact_id"
+  },
+  {
+    "id": "q07",
+    "question": "What values does the --forwarded-allow-ips option take?",
+    "expected_doc": "advanced_behind-a-proxy.md",
+    "expected_section_or_quote": "pass the IP addresses that should be trusted to read those forwarded headers",
+    "type": "exact_id"
+  },
+  {
+    "id": "q08",
+    "question": "What does the --workers option do?",
+    "expected_doc": "deployment_server-workers.md",
+    "expected_section_or_quote": "You can start multiple workers with the `--workers` command line option",
+    "type": "exact_id"
+  },
+  {
+    "id": "q09",
+    "question": "When do I need pyjwt?",
+    "expected_doc": "tutorial_security_oauth2-jwt.md",
+    "expected_section_or_quote": "you should install the cryptography library dependency `pyjwt[crypto]`",
+    "type": "exact_id"
+  },
+  {
+    "id": "q10",
+    "question": "When is WebSocketDisconnect raised?",
+    "expected_doc": "advanced_websockets.md",
+    "expected_section_or_quote": "will raise a `WebSocketDisconnect` exception",
+    "type": "exact_id"
+  },
+  {
+    "id": "q11",
+    "question": "What does Depends(get_http_client, scope=\"lifespan\") do?",
+    "expected_doc": "tutorial_dependencies_dependencies-with-yield.md",
+    "expected_section_or_quote": "FastAPI calls the dependency once at startup, shares the client across requests",
+    "type": "exact_id"
+  },
+  {
+    "id": "q12",
+    "question": "What is response_model=None used for?",
+    "expected_doc": "tutorial_response-model.md",
+    "expected_section_or_quote": "`response_model=None` to disable creating a response model",
+    "type": "exact_id"
+  },
+  {
+    "id": "q13",
+    "question": "How can I reply to the caller first and do a slow job like mailing them afterwards?",
+    "expected_doc": "tutorial_background-tasks.md",
+    "expected_section_or_quote": "You can define background tasks to be run *after* returning a response.",
+    "type": "paraphrase"
+  },
+  {
+    "id": "q14",
+    "question": "Why is my browser app on one port treated as a stranger by my API on another port?",
+    "expected_doc": "tutorial_cors.md",
+    "expected_section_or_quote": "they use different protocols or ports, so, they are different \"origins\".",
+    "type": "paraphrase"
+  },
+  {
+    "id": "q15",
+    "question": "If I register two wrappers around every request, which one sees the incoming call first?",
+    "expected_doc": "tutorial_middleware.md",
+    "expected_section_or_quote": "The last middleware added is the *outermost*, and the first is the *innermost*.",
+    "type": "paraphrase"
+  },
+  {
+    "id": "q16",
+    "question": "How can I open a database connection for one call and be sure it gets closed later?",
+    "expected_doc": "tutorial_dependencies_dependencies-with-yield.md",
+    "expected_section_or_quote": "create a database session and close it after finishing",
+    "type": "paraphrase"
+  },
+  {
+    "id": "q17",
+    "question": "What is the difference between the packaged snapshot of my app and the thing that is actually executing?",
+    "expected_doc": "deployment_docker.md",
+    "expected_section_or_quote": "normally refers to the running instance",
+    "type": "paraphrase"
+  },
+  {
+    "id": "q18",
+    "question": "Can a stranger read the data inside the login token my server hands out?",
+    "expected_doc": "tutorial_security_oauth2-jwt.md",
+    "expected_section_or_quote": "It is not encrypted, so, anyone could recover the information from the contents.",
+    "type": "paraphrase"
+  },
+  {
+    "id": "q19",
+    "question": "Why should I avoid keeping users' raw passwords in storage?",
+    "expected_doc": "tutorial_security_oauth2-jwt.md",
+    "expected_section_or_quote": "the thief won't have your users' plaintext passwords, only the hashes",
+    "type": "paraphrase"
+  },
+  {
+    "id": "q20",
+    "question": "How are huge video uploads accepted without filling up RAM?",
+    "expected_doc": "tutorial_request-files.md",
+    "expected_section_or_quote": "A file stored in memory up to a maximum size limit, and after passing this limit it will be stored on disk.",
+    "type": "paraphrase"
+  },
+  {
+    "id": "q21",
+    "question": "I can't decide which style of function to write for my endpoint. What is the safe choice?",
+    "expected_doc": "async.md",
+    "expected_section_or_quote": "If you just don't know, use normal `def`.",
+    "type": "paraphrase"
+  },
+  {
+    "id": "q22",
+    "question": "My single main file has become too long. How do I move groups of routes into their own modules?",
+    "expected_doc": "tutorial_bigger-applications.md",
+    "expected_section_or_quote": "for that module using `APIRouter`",
+    "type": "paraphrase"
+  },
+  {
+    "id": "q23",
+    "question": "Where should secret keys and database logins live instead of in the source code?",
+    "expected_doc": "advanced_settings.md",
+    "expected_section_or_quote": "provide them in environment variables that are read by the application",
+    "type": "paraphrase"
+  },
+  {
+    "id": "q24",
+    "question": "How can I stop private fields from leaking into what my API sends back?",
+    "expected_doc": "tutorial_response-model.md",
+    "expected_section_or_quote": "It will **limit and filter** the output data to what is defined in the return type.",
+    "type": "paraphrase"
+  },
+  {
+    "id": "q25",
+    "question": "Why can't allow_origins be a wildcard when cookies must be sent?",
+    "expected_doc": "tutorial_cors.md",
+    "expected_section_or_quote": "can be set to `['*']` if `allow_credentials` is set to `True`",
+    "type": "mixed"
+  },
+  {
+    "id": "q26",
+    "question": "How do I receive an X-Token header that the client sends more than once?",
+    "expected_doc": "tutorial_header-params.md",
+    "expected_section_or_quote": "You will receive all the values from the duplicate header as a Python `list`.",
+    "type": "mixed"
+  },
+  {
+    "id": "q27",
+    "question": "Why do Cookie parameters fail when I press Execute in /docs?",
+    "expected_doc": "tutorial_cookie-params.md",
+    "expected_section_or_quote": "because the docs UI works with **JavaScript**, the cookies won't be sent",
+    "type": "mixed"
+  },
+  {
+    "id": "q28",
+    "question": "What should I raise instead of HTTPException inside a WebSocket endpoint?",
+    "expected_doc": "advanced_websockets.md",
+    "expected_section_or_quote": "instead we raise a `WebSocketException`",
+    "type": "mixed"
+  },
+  {
+    "id": "q29",
+    "question": "Which status_code fits an endpoint that has nothing to send back?",
+    "expected_doc": "tutorial_response-status-code.md",
+    "expected_section_or_quote": "A special case is `204`, \"No Content\".",
+    "type": "mixed"
+  },
+  {
+    "id": "q30",
+    "question": "If I set both a return annotation and response_model, which one wins?",
+    "expected_doc": "tutorial_response-model.md",
+    "expected_section_or_quote": "the `response_model` will take priority",
+    "type": "mixed"
+  },
+  {
+    "id": "q31",
+    "question": "The browser cannot see my custom X- header. Which CORS setting fixes it?",
+    "expected_doc": "tutorial_middleware.md",
+    "expected_section_or_quote": "using the parameter `expose_headers`",
+    "type": "mixed"
+  },
+  {
+    "id": "q32",
+    "question": "How do I cap the q query parameter at 50 characters using Annotated?",
+    "expected_doc": "tutorial_query-params-str-validations.md",
+    "expected_section_or_quote": "set the parameter `max_length` to `50`",
+    "type": "mixed"
+  },
+  {
+    "id": "q33",
+    "question": "How is mounting StaticFiles different from including an APIRouter?",
+    "expected_doc": "tutorial_static-files.md",
+    "expected_section_or_quote": "This is different from using an `APIRouter` as a mounted application is completely independent.",
+    "type": "mixed"
+  },
+  {
+    "id": "q34",
+    "question": "Behind my proxy, redirects point to http://localhost. Which option makes them use the public https address?",
+    "expected_doc": "advanced_behind-a-proxy.md",
+    "expected_section_or_quote": "before setting the *CLI Option* `--forwarded-allow-ips` it could redirect to `http://localhost:8000/items/`",
+    "type": "mixed"
+  },
+  {
+    "id": "q35",
+    "question": "Why does my numeric env var arrive as text, before BaseSettings converts it?",
+    "expected_doc": "advanced_settings.md",
+    "expected_section_or_quote": "any value read in Python from an environment variable will be a `str`",
+    "type": "mixed"
+  },
+  {
+    "id": "q36",
+    "question": "Should my test_ functions be async def when I use TestClient?",
+    "expected_doc": "tutorial_testing.md",
+    "expected_section_or_quote": "the testing functions are normal `def`, not `async def`",
+    "type": "mixed"
+  },
+  {
+    "id": "q37",
+    "question": "How do I use FastAPI's built-in RateLimiter to allow 100 requests per minute per client?",
+    "expected_doc": null,
+    "expected_section_or_quote": null,
+    "type": "unanswerable"
+  },
+  {
+    "id": "q38",
+    "question": "How do I consume messages from an Apache Kafka topic with FastAPI?",
+    "expected_doc": null,
+    "expected_section_or_quote": null,
+    "type": "unanswerable"
+  },
+  {
+    "id": "q39",
+    "question": "What is the monthly price of the paid FastAPI Cloud plan?",
+    "expected_doc": null,
+    "expected_section_or_quote": null,
+    "type": "unanswerable"
+  },
+  {
+    "id": "q40",
+    "question": "How do I serve a gRPC service from a FastAPI app?",
+    "expected_doc": null,
+    "expected_section_or_quote": null,
+    "type": "unanswerable"
+  }
+]

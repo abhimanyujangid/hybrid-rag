@@ -1,0 +1,72 @@
+[
+  {
+    "id": "h01",
+    "question": "How is BackgroundTask (without s) different from BackgroundTasks?",
+    "expected_doc": "tutorial_background-tasks.md",
+    "expected_section_or_quote": "avoid accidentally importing the alternative `BackgroundTask` (without the `s` at the end)",
+    "type": "exact_id"
+  },
+  {
+    "id": "h02",
+    "question": "What does app.frontend() use underneath?",
+    "expected_doc": "tutorial_static-files.md",
+    "expected_section_or_quote": "`app.frontend()` uses `StaticFiles` underneath",
+    "type": "exact_id"
+  },
+  {
+    "id": "h03",
+    "question": "Which UploadFile attribute holds the MIME type?",
+    "expected_doc": "tutorial_request-files.md",
+    "expected_section_or_quote": "`content_type`: A `str` with the content type",
+    "type": "exact_id"
+  },
+  {
+    "id": "h04",
+    "question": "How can I measure how long each call takes and tell the caller?",
+    "expected_doc": "tutorial_middleware.md",
+    "expected_section_or_quote": "containing the time in seconds that it took to process the request",
+    "type": "paraphrase"
+  },
+  {
+    "id": "h05",
+    "question": "While my program is stuck waiting on a slow disk, can it get something else done?",
+    "expected_doc": "async.md",
+    "expected_section_or_quote": "the computer can go and do some other work",
+    "type": "paraphrase"
+  },
+  {
+    "id": "h06",
+    "question": "How do I make my service use every CPU on the machine?",
+    "expected_doc": "deployment_server-workers.md",
+    "expected_section_or_quote": "to take advantage of **multiple cores** and to be able to handle more requests",
+    "type": "paraphrase"
+  },
+  {
+    "id": "h07",
+    "question": "In a yield dependency, what does wrapping it in try/finally guarantee?",
+    "expected_doc": "tutorial_dependencies_dependencies-with-yield.md",
+    "expected_section_or_quote": "make sure the exit steps are executed, no matter if there was an exception or not",
+    "type": "mixed"
+  },
+  {
+    "id": "h08",
+    "question": "When do I need root_path with a proxy that serves my app under /api/v1?",
+    "expected_doc": "advanced_behind-a-proxy.md",
+    "expected_section_or_quote": "You could have a proxy that adds a path prefix to your application.",
+    "type": "mixed"
+  },
+  {
+    "id": "h09",
+    "question": "If a user edits the expiry inside a JWT, will the server notice?",
+    "expected_doc": "tutorial_security_oauth2-jwt.md",
+    "expected_section_or_quote": "tried to modify the token to change the expiration, you would be able to discover it",
+    "type": "mixed"
+  },
+  {
+    "id": "h10",
+    "question": "How do I schedule a nightly cron job inside FastAPI?",
+    "expected_doc": null,
+    "expected_section_or_quote": null,
+    "type": "unanswerable"
+  }
+]

@@ -1,0 +1,26 @@
+services:
+  api:
+    build: .
+    ports:
+      - "127.0.0.1:${API_PORT:-8000}:8000"
+    environment:
+      QDRANT_URL: http://qdrant:6333
+      # Ollama runs on the host machine, so it can use the GPU.
+      OLLAMA_URL: http://host.docker.internal:11434
+      LLM_MODEL: ${LLM_MODEL:-qwen2.5:7b}
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    volumes:
+      - index:/app/data/vector_store
+    depends_on:
+      - qdrant
+    restart: on-failure # until Qdrant is ready to accept connections
+
+  qdrant:
+    image: qdrant/qdrant:v1.20.1
+    volumes:
+      - qdrant:/qdrant/storage
+
+volumes:
+  index:
+  qdrant:

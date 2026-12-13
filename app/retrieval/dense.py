@@ -92,7 +92,10 @@ def open_index(chunks: list[dict], store: Path = STORE_PATH) -> DenseIndex:
     """
     store.mkdir(parents=True, exist_ok=True)
     try:
-        client = QdrantClient(path=str(store))
+        if settings.qdrant_url:
+            client = QdrantClient(url=settings.qdrant_url)
+        else:
+            client = QdrantClient(path=str(store))
     except RuntimeError as error:
         if "already accessed" not in str(error):
             raise

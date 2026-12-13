@@ -3,3 +3,6 @@ pytest
 rank-bm25
 fastembed
 qdrant-client
+fastapi
+uvicorn
+httpx

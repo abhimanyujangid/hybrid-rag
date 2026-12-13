@@ -8,8 +8,8 @@ class Settings(BaseSettings):
     embedding_model: str = ""
 
     # Chunking
-    chunk_size: int = 500
-    chunk_overlap: int = 75
+    chunk_size: int = 300  # words; the embedding model truncates at 512 tokens
+    chunk_overlap: int = 50
 
     # Retrieval
     dense_top_k: int = 20

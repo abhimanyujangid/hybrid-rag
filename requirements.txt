@@ -1,3 +1,5 @@
 pydantic-settings
 pytest
 rank-bm25
+fastembed
+qdrant-client

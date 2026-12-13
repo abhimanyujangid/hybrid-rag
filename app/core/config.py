@@ -5,7 +5,7 @@ from pydantic_settings import BaseSettings, SettingsConfigDict
 class Settings(BaseSettings):
     # Models (kept in config because model names go out of date quickly)
     llm_model: str = ""
-    embedding_model: str = ""
+    embedding_model: str = "BAAI/bge-small-en-v1.5"
 
     # Chunking
     chunk_size: int = 300  # words; the embedding model truncates at 512 tokens

@@ -1,9 +1,11 @@
 """Split a document into chunks: first by heading, then by a sliding word window.
 
+A window is shortened further if it has more tokens than the embedding model reads.
 Chunk text is always a slice of the original document, never re-joined words,
 so quotes from the docs still match character for character.
 """
 import re
+from typing import Callable
 
 from app.ingestion.loader import clean_heading
 
@@ -68,21 +70,51 @@ def merge_small_sections(text: str, sections: list[dict]) -> list[dict]:
     return blocks
 
 
-def window_spans(text: str, size: int, overlap: int) -> list[tuple[int, int]]:
-    """Character spans of windows of `size` words, each sharing `overlap` words with the last."""
+def window_spans(
+    text: str,
+    size: int,
+    overlap: int,
+    count_tokens: Callable[[str], int] | None = None,
+    max_tokens: int = 0,
+) -> list[tuple[int, int]]:
+    """Character spans of windows of up to `size` words that overlap the one before.
+
+    With `count_tokens`, a window also shrinks until it fits in `max_tokens`.
+    A single word longer than that is left whole.
+    """
     words = [match.span() for match in re.finditer(r"\S+", text)]
+
+    def fits(first: int, last: int) -> bool:
+        return count_tokens(text[words[first][0]:words[last - 1][1]]) <= max_tokens
+
     spans = []
     first = 0
     while first < len(words):
         last = min(first + size, len(words))
+        if count_tokens and not fits(first, last):
+            low, high = first + 1, last - 1  # binary search for the longest window that fits
+            while low < high:
+                middle = (low + high + 1) // 2
+                if fits(first, middle):
+                    low = middle
+                else:
+                    high = middle - 1
+            last = low
         spans.append((words[first][0], words[last - 1][1]))
         if last == len(words):
             break
-        first = last - overlap
+        # A shortened window shares at most half its words, so we always move forward.
+        first = last - min(overlap, (last - first) // 2)
     return spans
 
 
-def chunk_document(document: dict, size: int, overlap: int) -> list[dict]:
+def chunk_document(
+    document: dict,
+    size: int,
+    overlap: int,
+    count_tokens: Callable[[str], int] | None = None,
+    max_tokens: int = 512,
+) -> list[dict]:
     """Turn one loaded document into chunks with citation metadata."""
     if size <= 0 or not 0 <= overlap < size:
         raise ValueError(f"need size > 0 and 0 <= overlap < size, got size={size}, overlap={overlap}")
@@ -92,7 +124,7 @@ def chunk_document(document: dict, size: int, overlap: int) -> list[dict]:
     chunks = []
     for block in merge_small_sections(text, split_sections(text)):
         body = text[block["start"]:block["end"]]
-        for start, end in window_spans(body, size, overlap):
+        for start, end in window_spans(body, size, overlap, count_tokens, max_tokens):
             chunks.append({
                 "chunk_id": f"{stem}-{len(chunks) + 1:03d}",
                 "document": document["document"],

@@ -6,6 +6,8 @@ import pytest
 
 from app.ingestion.chunker import chunk_document
 from app.ingestion.loader import load_documents
+from app.ingestion.pipeline import build_chunks
+from app.ingestion.tokens import token_counter
 
 ROOT = Path(__file__).resolve().parents[1]
 DOCUMENTS = ROOT / "data" / "documents"
@@ -50,6 +52,16 @@ def test_metadata_and_stable_ids():
     assert all(c["page"] is None and c["title"] == "Sample" for c in chunks)
 
 
+def test_window_shrinks_to_fit_the_token_limit():
+    # Pretend every word is three tokens, so 100 words would be 300 tokens.
+    chunks = chunk_document(
+        make_document(words(250)), size=100, overlap=20,
+        count_tokens=lambda text: 3 * len(text.split()), max_tokens=90,
+    )
+    assert all(len(c["text"].split()) <= 30 for c in chunks)
+    assert {w for c in chunks for w in c["text"].split()} == set(words(250).split())
+
+
 @pytest.mark.parametrize("size,overlap", [(0, 0), (100, 100), (100, -1)])
 def test_bad_settings_are_rejected(size, overlap):
     with pytest.raises(ValueError):
@@ -63,18 +75,20 @@ def test_titles_have_no_anchor_or_front_matter():
 
 
 @pytest.mark.parametrize("size,overlap", SIZES)
-def test_real_chunks_respect_size_and_are_verbatim(size, overlap):
-    for document in load_documents(DOCUMENTS):
-        for chunk in chunk_document(document, size, overlap):
-            assert len(chunk["text"].split()) <= size
-            assert chunk["text"] in document["text"]
+def test_real_chunks_respect_limits_and_are_verbatim(size, overlap):
+    texts = {d["document"]: d["text"] for d in load_documents(DOCUMENTS)}
+    count_tokens = token_counter()
+    for chunk in build_chunks(size, overlap):
+        assert len(chunk["text"].split()) <= size
+        assert count_tokens(chunk["text"]) <= 512
+        assert chunk["text"] in texts[chunk["document"]]
 
 
 @pytest.mark.parametrize("size,overlap", SIZES)
 def test_every_golden_quote_fits_inside_one_chunk(size, overlap):
     # Only the tuning set: the held-out set stays unused until task 07.
     golden = json.loads((ROOT / "evals" / "golden_set.json").read_text())
-    chunks = [c for d in load_documents(DOCUMENTS) for c in chunk_document(d, size, overlap)]
+    chunks = build_chunks(size, overlap)
     missing = [
         row["id"]
         for row in golden

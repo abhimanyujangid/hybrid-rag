@@ -37,8 +37,12 @@ flowchart TD
         left -- Yes --> again
     end
 
-    one --> label
-    left -- No --> label
+    one --> tok
+    left -- No --> tok
+    tok{"Is a part over 512 tokens?<br/>(more than the model can read)"}
+    tok -- Yes --> short["Make that part shorter until it fits,<br/>the rest goes to the next part"]
+    tok -- No --> label
+    short --> label
 
     subgraph S4["Step 4: Label every part"]
         label["Copy the text exactly as written"] --> tags["Add:<br/>ID (file-001, file-002, ...)<br/>file name<br/>title<br/>heading path<br/>page (empty, these files have no pages)"]

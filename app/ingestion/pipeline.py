@@ -9,13 +9,19 @@ from pathlib import Path
 from app.core.config import settings
 from app.ingestion.chunker import chunk_document
 from app.ingestion.loader import load_documents
+from app.ingestion.tokens import token_counter
 
 DATA = Path(__file__).resolve().parents[2] / "data"
 
 
 def build_chunks(size: int, overlap: int) -> list[dict]:
     documents = load_documents(DATA / "documents")
-    return [chunk for document in documents for chunk in chunk_document(document, size, overlap)]
+    count_tokens = token_counter()
+    return [
+        chunk
+        for document in documents
+        for chunk in chunk_document(document, size, overlap, count_tokens, settings.chunk_max_tokens)
+    ]
 
 
 def main() -> None:
@@ -37,6 +43,8 @@ def main() -> None:
     print(f"size={args.size} overlap={args.overlap} -> {out.name}")
     print(f"documents={len({c['document'] for c in chunks})} chunks={len(chunks)}")
     print(f"words per chunk: avg={sum(lengths) / len(lengths):.0f} min={min(lengths)} max={max(lengths)}")
+    count_tokens = token_counter()
+    print(f"longest chunk in tokens: {max(count_tokens(c['text']) for c in chunks)}")
 
 
 if __name__ == "__main__":

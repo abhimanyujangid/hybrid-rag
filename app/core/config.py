@@ -10,6 +10,7 @@ class Settings(BaseSettings):
     # Chunking
     chunk_size: int = 300  # words; the embedding model truncates at 512 tokens
     chunk_overlap: int = 50
+    chunk_max_tokens: int = 512  # what the embedding model reads
 
     # Retrieval
     dense_top_k: int = 20

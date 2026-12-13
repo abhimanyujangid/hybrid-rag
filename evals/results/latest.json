@@ -1,0 +1,1604 @@
+{
+ "config": {
+  "chunk_size": 300,
+  "chunk_overlap": 50,
+  "chunks": 842,
+  "embedding_model": "BAAI/bge-small-en-v1.5",
+  "rrf_k": 60,
+  "final_top_k": 5
+ },
+ "summary": {
+  "bm25": {
+   "exact_id": {
+    "doc": 0.9166666666666666,
+    "quote": 0.9166666666666666,
+    "rr": 0.7458333333333332,
+    "n": 12
+   },
+   "paraphrase": {
+    "doc": 0.5,
+    "quote": 0.16666666666666666,
+    "rr": 0.125,
+    "n": 12
+   },
+   "mixed": {
+    "doc": 1.0,
+    "quote": 1.0,
+    "rr": 0.7555555555555555,
+    "n": 12
+   },
+   "all": {
+    "doc": 0.8055555555555556,
+    "quote": 0.6944444444444444,
+    "rr": 0.5421296296296296,
+    "n": 36
+   }
+  },
+  "dense": {
+   "exact_id": {
+    "doc": 0.9166666666666666,
+    "quote": 0.8333333333333334,
+    "rr": 0.625,
+    "n": 12
+   },
+   "paraphrase": {
+    "doc": 0.6666666666666666,
+    "quote": 0.25,
+    "rr": 0.15277777777777776,
+    "n": 12
+   },
+   "mixed": {
+    "doc": 0.6666666666666666,
+    "quote": 0.6666666666666666,
+    "rr": 0.625,
+    "n": 12
+   },
+   "all": {
+    "doc": 0.75,
+    "quote": 0.5833333333333334,
+    "rr": 0.46759259259259256,
+    "n": 36
+   }
+  },
+  "hybrid": {
+   "exact_id": {
+    "doc": 1.0,
+    "quote": 0.9166666666666666,
+    "rr": 0.875,
+    "n": 12
+   },
+   "paraphrase": {
+    "doc": 0.6666666666666666,
+    "quote": 0.4166666666666667,
+    "rr": 0.2638888888888889,
+    "n": 12
+   },
+   "mixed": {
+    "doc": 0.9166666666666666,
+    "quote": 0.9166666666666666,
+    "rr": 0.6833333333333332,
+    "n": 12
+   },
+   "all": {
+    "doc": 0.8611111111111112,
+    "quote": 0.75,
+    "rr": 0.6074074074074074,
+    "n": 36
+   }
+  }
+ },
+ "questions": [
+  {
+   "id": "q01",
+   "type": "exact_id",
+   "modes": {
+    "bm25": {
+     "doc": 1.0,
+     "quote": 1.0,
+     "rr": 0.25,
+     "top": [
+      "tutorial_background-tasks-005",
+      "async-004",
+      "advanced_advanced-dependencies-002",
+      "tutorial_background-tasks-004",
+      "async-003"
+     ]
+    },
+    "dense": {
+     "doc": 1.0,
+     "quote": 1.0,
+     "rr": 0.3333333333333333,
+     "top": [
+      "tutorial_background-tasks-002",
+      "tutorial_background-tasks-006",
+      "tutorial_background-tasks-004",
+      "tutorial_background-tasks-007",
+      "tutorial_background-tasks-003"
+     ]
+    },
+    "hybrid": {
+     "doc": 1.0,
+     "quote": 1.0,
+     "rr": 0.5,
+     "top": [
+      "tutorial_background-tasks-002",
+      "tutorial_background-tasks-004",
+      "tutorial_background-tasks-005",
+      "tutorial_background-tasks-006",
+      "advanced_advanced-dependencies-016"
+     ]
+    }
+   }
+  },
+  {
+   "id": "q02",
+   "type": "exact_id",
+   "modes": {
+    "bm25": {
+     "doc": 1.0,
+     "quote": 1.0,
+     "rr": 1.0,
+     "top": [
+      "tutorial_cors-005",
+      "tutorial_cors-006",
+      "tutorial_query-params-str-validations-007",
+      "tutorial_body-008",
+      "tutorial_query-params-str-validations-001"
+     ]
+    },
+    "dense": {
+     "doc": 1.0,
+     "quote": 1.0,
+     "rr": 0.5,
+     "top": [
+      "tutorial_cors-006",
+      "tutorial_cors-005",
+      "advanced_middleware-004",
+      "tutorial_header-param-models-006",
+      "tutorial_query-params-str-validations-013"
+     ]
+    },
+    "hybrid": {
+     "doc": 1.0,
+     "quote": 1.0,
+     "rr": 1.0,
+     "top": [
+      "tutorial_cors-005",
+      "tutorial_cors-006",
+      "tutorial_query-params-str-validations-011",
+      "tutorial_query-params-006",
+      "advanced_middleware-004"
+     ]
+    }
+   }
+  },
+  {
+   "id": "q03",
+   "type": "exact_id",
+   "modes": {
+    "bm25": {
+     "doc": 1.0,
+     "quote": 1.0,
+     "rr": 1.0,
+     "top": [
+      "tutorial_cors-005",
+      "tutorial_cors-006",
+      "tutorial_cors-004",
+      "deployment_index-001",
+      "tutorial_query-params-str-validations-011"
+     ]
+    },
+    "dense": {
+     "doc": 1.0,
+     "quote": 0.0,
+     "rr": 0.0,
+     "top": [
+      "tutorial_cors-006",
+      "tutorial_security_simple-oauth2-008",
+      "advanced_security_http-basic-auth-006",
+      "tutorial_security_oauth2-jwt-011",
+      "advanced_security_oauth2-scopes-013"
+     ]
+    },
+    "hybrid": {
+     "doc": 1.0,
+     "quote": 0.0,
+     "rr": 0.0,
+     "top": [
+      "tutorial_cors-006",
+      "tutorial_cors-004",
+      "advanced_security_http-basic-auth-006",
+      "advanced_security_http-basic-auth-003",
+      "advanced_middleware-004"
+     ]
+    }
+   }
+  },
+  {
+   "id": "q04",
+   "type": "exact_id",
+   "modes": {
+    "bm25": {
+     "doc": 1.0,
+     "quote": 1.0,
+     "rr": 1.0,
+     "top": [
+      "advanced_request-body-limits-004",
+      "tutorial_query-params-str-validations-005",
+      "tutorial_sql-databases-013",
+      "tutorial_query-params-str-validations-004",
+      "tutorial_request-form-models-005"
+     ]
+    },
+    "dense": {
+     "doc": 1.0,
+     "quote": 1.0,
+     "rr": 0.3333333333333333,
+     "top": [
+      "tutorial_query-params-str-validations-009",
+      "tutorial_response-model-017",
+      "advanced_request-body-limits-004",
+      "tutorial_query-params-str-validations-005",
+      "tutorial_query-params-002"
+     ]
+    },
+    "hybrid": {
+     "doc": 1.0,
+     "quote": 1.0,
+     "rr": 1.0,
+     "top": [
+      "advanced_request-body-limits-004",
+      "tutorial_query-params-str-validations-005",
+      "tutorial_response-model-017",
+      "tutorial_query-params-str-validations-004",
+      "tutorial_request-form-models-005"
+     ]
+    }
+   }
+  },
+  {
+   "id": "q05",
+   "type": "exact_id",
+   "modes": {
+    "bm25": {
+     "doc": 1.0,
+     "quote": 1.0,
+     "rr": 0.5,
+     "top": [
+      "advanced_security_http-basic-auth-005",
+      "advanced_security_http-basic-auth-003",
+      "tutorial_request-form-models-006",
+      "tutorial_security_get-current-user-004",
+      "advanced_security_http-basic-auth-004"
+     ]
+    },
+    "dense": {
+     "doc": 1.0,
+     "quote": 1.0,
+     "rr": 1.0,
+     "top": [
+      "advanced_security_http-basic-auth-003",
+      "advanced_security_http-basic-auth-005",
+      "tutorial_security_simple-oauth2-005",
+      "tutorial_response-model-004",
+      "tutorial_extra-models-003"
+     ]
+    },
+    "hybrid": {
+     "doc": 1.0,
+     "quote": 1.0,
+     "rr": 1.0,
+     "top": [
+      "advanced_security_http-basic-auth-003",
+      "advanced_security_http-basic-auth-005",
+      "advanced_security_http-basic-auth-004",
+      "tutorial_response-model-004",
+      "tutorial_request-form-models-006"
+     ]
+    }
+   }
+  },
+  {
+   "id": "q06",
+   "type": "exact_id",
+   "modes": {
+    "bm25": {
+     "doc": 1.0,
+     "quote": 1.0,
+     "rr": 0.2,
+     "top": [
+      "deployment_server-workers-005",
+      "async-007",
+      "deployment_docker-006",
+      "advanced_generate-clients-005",
+      "how-to_configure-swagger-ui-004"
+     ]
+    },
+    "dense": {
+     "doc": 0.0,
+     "quote": 0.0,
+     "rr": 0.0,
+     "top": [
+      "how-to_custom-docs-ui-assets-003",
+      "tutorial_header-param-models-004",
+      "how-to_conditional-openapi-002",
+      "tutorial_query-param-models-003",
+      "tutorial_metadata-008"
+     ]
+    },
+    "hybrid": {
+     "doc": 1.0,
+     "quote": 1.0,
+     "rr": 1.0,
+     "top": [
+      "how-to_configure-swagger-ui-004",
+      "deployment_server-workers-005",
+      "how-to_custom-docs-ui-assets-003",
+      "async-007",
+      "tutorial_header-param-models-004"
+     ]
+    }
+   }
+  },
+  {
+   "id": "q07",
+   "type": "exact_id",
+   "modes": {
+    "bm25": {
+     "doc": 1.0,
+     "quote": 1.0,
+     "rr": 1.0,
+     "top": [
+      "tutorial_metadata-003",
+      "tutorial_metadata-004",
+      "tutorial_bigger-applications-008",
+      "tutorial_bigger-applications-007",
+      "how-to_general-003"
+     ]
+    },
+    "dense": {
+     "doc": 1.0,
+     "quote": 1.0,
+     "rr": 0.3333333333333333,
+     "top": [
+      "tutorial_path-operation-configuration-003",
+      "tutorial_metadata-004",
+      "tutorial_metadata-003",
+      "tutorial_schema-extra-example-006",
+      "advanced_generate-clients-013"
+     ]
+    },
+    "hybrid": {
+     "doc": 1.0,
+     "quote": 1.0,
+     "rr": 1.0,
+     "top": [
+      "tutorial_metadata-003",
+      "tutorial_metadata-004",
+      "tutorial_bigger-applications-008",
+      "tutorial_path-operation-configuration-003",
+      "tutorial_schema-extra-example-006"
+     ]
+    }
+   }
+  },
+  {
+   "id": "q08",
+   "type": "exact_id",
+   "modes": {
+    "bm25": {
+     "doc": 0.0,
+     "quote": 0.0,
+     "rr": 0.0,
+     "top": [
+      "deployment_concepts-004",
+      "tutorial_server-sent-events-002",
+      "tutorial_response-model-001",
+      "tutorial_first-steps-004",
+      "tutorial_response-status-code-002"
+     ]
+    },
+    "dense": {
+     "doc": 1.0,
+     "quote": 1.0,
+     "rr": 1.0,
+     "top": [
+      "advanced_testing-lifespan-002",
+      "advanced_testing-dependencies-002",
+      "tutorial_dependencies_dependencies-with-yield-010",
+      "advanced_behind-a-proxy-010",
+      "advanced_behind-a-proxy-011"
+     ]
+    },
+    "hybrid": {
+     "doc": 1.0,
+     "quote": 1.0,
+     "rr": 1.0,
+     "top": [
+      "advanced_testing-lifespan-002",
+      "deployment_concepts-004",
+      "advanced_testing-dependencies-002",
+      "tutorial_server-sent-events-002",
+      "tutorial_dependencies_dependencies-with-yield-010"
+     ]
+    }
+   }
+  },
+  {
+   "id": "q09",
+   "type": "exact_id",
+   "modes": {
+    "bm25": {
+     "doc": 1.0,
+     "quote": 1.0,
+     "rr": 1.0,
+     "top": [
+      "tutorial_security_oauth2-jwt-003",
+      "tutorial_security_oauth2-jwt-008",
+      "tutorial_security_oauth2-jwt-002",
+      "tutorial_security_simple-oauth2-006",
+      "advanced_generate-clients-005"
+     ]
+    },
+    "dense": {
+     "doc": 1.0,
+     "quote": 1.0,
+     "rr": 1.0,
+     "top": [
+      "tutorial_security_oauth2-jwt-003",
+      "tutorial_security_oauth2-jwt-011",
+      "tutorial_security_simple-oauth2-008",
+      "tutorial_security_get-current-user-002",
+      "tutorial_security_simple-oauth2-011"
+     ]
+    },
+    "hybrid": {
+     "doc": 1.0,
+     "quote": 1.0,
+     "rr": 1.0,
+     "top": [
+      "tutorial_security_oauth2-jwt-003",
+      "tutorial_security_oauth2-jwt-008",
+      "tutorial_security_simple-oauth2-006",
+      "tutorial_security_simple-oauth2-011",
+      "tutorial_security_oauth2-jwt-001"
+     ]
+    }
+   }
+  },
+  {
+   "id": "q10",
+   "type": "exact_id",
+   "modes": {
+    "bm25": {
+     "doc": 1.0,
+     "quote": 1.0,
+     "rr": 1.0,
+     "top": [
+      "advanced_websockets-007",
+      "tutorial_dependencies_dependencies-with-yield-006",
+      "advanced_advanced-dependencies-015",
+      "tutorial_frontend-006",
+      "deployment_docker-003"
+     ]
+    },
+    "dense": {
+     "doc": 1.0,
+     "quote": 1.0,
+     "rr": 1.0,
+     "top": [
+      "advanced_websockets-007",
+      "advanced_websockets-005",
+      "advanced_websockets-006",
+      "advanced_opentelemetry-008",
+      "advanced_websockets-001"
+     ]
+    },
+    "hybrid": {
+     "doc": 1.0,
+     "quote": 1.0,
+     "rr": 1.0,
+     "top": [
+      "advanced_websockets-007",
+      "deployment_concepts-007",
+      "advanced_websockets-005",
+      "tutorial_dependencies_dependencies-with-yield-006",
+      "advanced_advanced-dependencies-015"
+     ]
+    }
+   }
+  },
+  {
+   "id": "q11",
+   "type": "exact_id",
+   "modes": {
+    "bm25": {
+     "doc": 1.0,
+     "quote": 1.0,
+     "rr": 1.0,
+     "top": [
+      "tutorial_debugging-002",
+      "deployment_https-013",
+      "deployment_docker-011",
+      "tutorial_security_oauth2-jwt-005",
+      "deployment_https-012"
+     ]
+    },
+    "dense": {
+     "doc": 1.0,
+     "quote": 1.0,
+     "rr": 1.0,
+     "top": [
+      "tutorial_debugging-002",
+      "advanced_advanced-python-types-002",
+      "python-types-002",
+      "advanced_async-tests-004",
+      "tutorial_bigger-applications-015"
+     ]
+    },
+    "hybrid": {
+     "doc": 1.0,
+     "quote": 1.0,
+     "rr": 1.0,
+     "top": [
+      "tutorial_debugging-002",
+      "tutorial_bigger-applications-015",
+      "advanced_advanced-python-types-002",
+      "tutorial_query-params-str-validations-015",
+      "advanced_advanced-python-types-001"
+     ]
+    }
+   }
+  },
+  {
+   "id": "q12",
+   "type": "exact_id",
+   "modes": {
+    "bm25": {
+     "doc": 1.0,
+     "quote": 1.0,
+     "rr": 1.0,
+     "top": [
+      "tutorial_path-params-008",
+      "tutorial_dependencies_index-011",
+      "advanced_security_oauth2-scopes-013",
+      "tutorial_security_simple-oauth2-010",
+      "advanced_security_oauth2-scopes-011"
+     ]
+    },
+    "dense": {
+     "doc": 1.0,
+     "quote": 1.0,
+     "rr": 1.0,
+     "top": [
+      "tutorial_path-params-008",
+      "tutorial_security_get-current-user-001",
+      "tutorial_security_simple-oauth2-010",
+      "tutorial_security_simple-oauth2-007",
+      "tutorial_security_get-current-user-002"
+     ]
+    },
+    "hybrid": {
+     "doc": 1.0,
+     "quote": 1.0,
+     "rr": 1.0,
+     "top": [
+      "tutorial_path-params-008",
+      "tutorial_security_simple-oauth2-010",
+      "advanced_security_oauth2-scopes-011",
+      "tutorial_security_simple-oauth2-009",
+      "advanced_security_oauth2-scopes-013"
+     ]
+    }
+   }
+  },
+  {
+   "id": "q13",
+   "type": "paraphrase",
+   "modes": {
+    "bm25": {
+     "doc": 1.0,
+     "quote": 0.0,
+     "rr": 0.0,
+     "top": [
+      "async-003",
+      "async-004",
+      "deployment_concepts-010",
+      "deployment_server-workers-005",
+      "tutorial_background-tasks-005"
+     ]
+    },
+    "dense": {
+     "doc": 1.0,
+     "quote": 1.0,
+     "rr": 0.5,
+     "top": [
+      "tutorial_middleware-003",
+      "tutorial_background-tasks-001",
+      "tutorial_dependencies_dependencies-with-yield-010",
+      "advanced_opentelemetry-005",
+      "advanced_websockets-006"
+     ]
+    },
+    "hybrid": {
+     "doc": 1.0,
+     "quote": 1.0,
+     "rr": 1.0,
+     "top": [
+      "tutorial_background-tasks-001",
+      "tutorial_background-tasks-007",
+      "async-003",
+      "tutorial_middleware-003",
+      "async-004"
+     ]
+    }
+   }
+  },
+  {
+   "id": "q14",
+   "type": "paraphrase",
+   "modes": {
+    "bm25": {
+     "doc": 0.0,
+     "quote": 0.0,
+     "rr": 0.0,
+     "top": [
+      "deployment_docker-011",
+      "deployment_docker-010",
+      "deployment_concepts-018",
+      "deployment_https-012",
+      "deployment_https-007"
+     ]
+    },
+    "dense": {
+     "doc": 1.0,
+     "quote": 0.0,
+     "rr": 0.0,
+     "top": [
+      "tutorial_cors-003",
+      "advanced_opentelemetry-005",
+      "advanced_behind-a-proxy-011",
+      "advanced_strict-content-type-003",
+      "advanced_websockets-005"
+     ]
+    },
+    "hybrid": {
+     "doc": 1.0,
+     "quote": 0.0,
+     "rr": 0.0,
+     "top": [
+      "advanced_opentelemetry-005",
+      "tutorial_cors-003",
+      "advanced_behind-a-proxy-011",
+      "deployment_https-011",
+      "deployment_docker-011"
+     ]
+    }
+   }
+  },
+  {
+   "id": "q15",
+   "type": "paraphrase",
+   "modes": {
+    "bm25": {
+     "doc": 0.0,
+     "quote": 0.0,
+     "rr": 0.0,
+     "top": [
+      "advanced_advanced-dependencies-010",
+      "advanced_settings-012",
+      "async-003",
+      "advanced_middleware-004",
+      "advanced_openapi-webhooks-002"
+     ]
+    },
+    "dense": {
+     "doc": 1.0,
+     "quote": 1.0,
+     "rr": 0.3333333333333333,
+     "top": [
+      "advanced_openapi-callbacks-002",
+      "tutorial_first-steps-010",
+      "tutorial_middleware-004",
+      "advanced_openapi-callbacks-001",
+      "advanced_openapi-callbacks-003"
+     ]
+    },
+    "hybrid": {
+     "doc": 0.0,
+     "quote": 0.0,
+     "rr": 0.0,
+     "top": [
+      "tutorial_dependencies_sub-dependencies-004",
+      "advanced_advanced-dependencies-010",
+      "advanced_openapi-callbacks-002",
+      "advanced_settings-012",
+      "tutorial_first-steps-010"
+     ]
+    }
+   }
+  },
+  {
+   "id": "q16",
+   "type": "paraphrase",
+   "modes": {
+    "bm25": {
+     "doc": 1.0,
+     "quote": 0.0,
+     "rr": 0.0,
+     "top": [
+      "deployment_https-004",
+      "tutorial_sql-databases-013",
+      "tutorial_body-updates-002",
+      "tutorial_extra-models-004",
+      "deployment_docker-011"
+     ]
+    },
+    "dense": {
+     "doc": 1.0,
+     "quote": 0.0,
+     "rr": 0.0,
+     "top": [
+      "tutorial_body-updates-004",
+      "tutorial_body-updates-002",
+      "tutorial_response-model-017",
+      "tutorial_body-updates-005",
+      "python-types-003"
+     ]
+    },
+    "hybrid": {
+     "doc": 1.0,
+     "quote": 0.0,
+     "rr": 0.0,
+     "top": [
+      "tutorial_body-updates-002",
+      "tutorial_sql-databases-013",
+      "deployment_https-004",
+      "tutorial_body-updates-004",
+      "tutorial_response-model-017"
+     ]
+    }
+   }
+  },
+  {
+   "id": "q17",
+   "type": "paraphrase",
+   "modes": {
+    "bm25": {
+     "doc": 1.0,
+     "quote": 1.0,
+     "rr": 0.5,
+     "top": [
+      "deployment_concepts-005",
+      "deployment_docker-003",
+      "async-005",
+      "deployment_concepts-004",
+      "advanced_openapi-callbacks-003"
+     ]
+    },
+    "dense": {
+     "doc": 1.0,
+     "quote": 0.0,
+     "rr": 0.0,
+     "top": [
+      "advanced_openapi-callbacks-009",
+      "advanced_openapi-callbacks-002",
+      "tutorial_sql-databases-017",
+      "advanced_opentelemetry-005",
+      "deployment_docker-011"
+     ]
+    },
+    "hybrid": {
+     "doc": 1.0,
+     "quote": 1.0,
+     "rr": 1.0,
+     "top": [
+      "deployment_docker-003",
+      "deployment_docker-011",
+      "deployment_docker-010",
+      "advanced_openapi-callbacks-009",
+      "deployment_concepts-005"
+     ]
+    }
+   }
+  },
+  {
+   "id": "q18",
+   "type": "paraphrase",
+   "modes": {
+    "bm25": {
+     "doc": 0.0,
+     "quote": 0.0,
+     "rr": 0.0,
+     "top": [
+      "tutorial_path-params-007",
+      "features-003",
+      "tutorial_security_first-steps-005",
+      "tutorial_request-files-004",
+      "deployment_docker-024"
+     ]
+    },
+    "dense": {
+     "doc": 1.0,
+     "quote": 0.0,
+     "rr": 0.0,
+     "top": [
+      "tutorial_security_oauth2-jwt-011",
+      "tutorial_security_simple-oauth2-009",
+      "tutorial_security_simple-oauth2-006",
+      "tutorial_security_first-steps-009",
+      "tutorial_security_simple-oauth2-011"
+     ]
+    },
+    "hybrid": {
+     "doc": 1.0,
+     "quote": 1.0,
+     "rr": 0.3333333333333333,
+     "top": [
+      "tutorial_security_first-steps-005",
+      "tutorial_security_first-steps-009",
+      "tutorial_security_oauth2-jwt-002",
+      "tutorial_security_oauth2-jwt-010",
+      "tutorial_path-params-007"
+     ]
+    }
+   }
+  },
+  {
+   "id": "q19",
+   "type": "paraphrase",
+   "modes": {
+    "bm25": {
+     "doc": 0.0,
+     "quote": 0.0,
+     "rr": 0.0,
+     "top": [
+      "tutorial_debugging-003",
+      "deployment_docker-010",
+      "advanced_openapi-callbacks-001",
+      "deployment_docker-011",
+      "deployment_server-workers-005"
+     ]
+    },
+    "dense": {
+     "doc": 0.0,
+     "quote": 0.0,
+     "rr": 0.0,
+     "top": [
+      "deployment_concepts-026",
+      "tutorial_handling-errors-009",
+      "deployment_https-002",
+      "tutorial_cookie-param-models-004",
+      "tutorial_server-sent-events-005"
+     ]
+    },
+    "hybrid": {
+     "doc": 0.0,
+     "quote": 0.0,
+     "rr": 0.0,
+     "top": [
+      "deployment_https-002",
+      "deployment_concepts-026",
+      "tutorial_debugging-003",
+      "deployment_docker-010",
+      "tutorial_handling-errors-009"
+     ]
+    }
+   }
+  },
+  {
+   "id": "q20",
+   "type": "paraphrase",
+   "modes": {
+    "bm25": {
+     "doc": 0.0,
+     "quote": 0.0,
+     "rr": 0.0,
+     "top": [
+      "deployment_index-002",
+      "tutorial_testing-006",
+      "tutorial_frontend-004",
+      "advanced_websockets-004",
+      "advanced_dataclasses-001"
+     ]
+    },
+    "dense": {
+     "doc": 0.0,
+     "quote": 0.0,
+     "rr": 0.0,
+     "top": [
+      "tutorial_request-forms-and-files-002",
+      "tutorial_frontend-004",
+      "tutorial_request-forms-004",
+      "tutorial_handling-errors-008",
+      "advanced_additional-responses-003"
+     ]
+    },
+    "hybrid": {
+     "doc": 0.0,
+     "quote": 0.0,
+     "rr": 0.0,
+     "top": [
+      "tutorial_frontend-004",
+      "deployment_index-002",
+      "tutorial_request-forms-and-files-002",
+      "tutorial_testing-006",
+      "tutorial_request-forms-004"
+     ]
+    }
+   }
+  },
+  {
+   "id": "q21",
+   "type": "paraphrase",
+   "modes": {
+    "bm25": {
+     "doc": 1.0,
+     "quote": 0.0,
+     "rr": 0.0,
+     "top": [
+      "async-007",
+      "deployment_docker-010",
+      "advanced_advanced-python-types-001",
+      "deployment_concepts-026",
+      "advanced_opentelemetry-004"
+     ]
+    },
+    "dense": {
+     "doc": 0.0,
+     "quote": 0.0,
+     "rr": 0.0,
+     "top": [
+      "advanced_templates-004",
+      "tutorial_query-params-002",
+      "advanced_additional-responses-003",
+      "tutorial_path-params-numeric-validations-004",
+      "features-005"
+     ]
+    },
+    "hybrid": {
+     "doc": 1.0,
+     "quote": 0.0,
+     "rr": 0.0,
+     "top": [
+      "tutorial_response-model-001",
+      "advanced_templates-004",
+      "async-007",
+      "deployment_docker-010",
+      "tutorial_query-params-002"
+     ]
+    }
+   }
+  },
+  {
+   "id": "q22",
+   "type": "paraphrase",
+   "modes": {
+    "bm25": {
+     "doc": 1.0,
+     "quote": 0.0,
+     "rr": 0.0,
+     "top": [
+      "tutorial_dependencies_global-dependencies-002",
+      "advanced_lifespan-005",
+      "tutorial_bigger-applications-014",
+      "deployment_server-workers-005",
+      "tutorial_testing-003"
+     ]
+    },
+    "dense": {
+     "doc": 1.0,
+     "quote": 1.0,
+     "rr": 1.0,
+     "top": [
+      "tutorial_bigger-applications-004",
+      "tutorial_bigger-applications-007",
+      "tutorial_bigger-applications-011",
+      "tutorial_bigger-applications-015",
+      "tutorial_bigger-applications-016"
+     ]
+    },
+    "hybrid": {
+     "doc": 1.0,
+     "quote": 1.0,
+     "rr": 0.5,
+     "top": [
+      "tutorial_bigger-applications-002",
+      "tutorial_bigger-applications-004",
+      "tutorial_dependencies_global-dependencies-002",
+      "advanced_lifespan-005",
+      "tutorial_bigger-applications-007"
+     ]
+    }
+   }
+  },
+  {
+   "id": "q23",
+   "type": "paraphrase",
+   "modes": {
+    "bm25": {
+     "doc": 1.0,
+     "quote": 1.0,
+     "rr": 1.0,
+     "top": [
+      "advanced_strict-content-type-002",
+      "advanced_generate-clients-005",
+      "deployment_concepts-001",
+      "deployment_server-workers-005",
+      "deployment_fastapicloud-004"
+     ]
+    },
+    "dense": {
+     "doc": 0.0,
+     "quote": 0.0,
+     "rr": 0.0,
+     "top": [
+      "advanced_opentelemetry-005",
+      "how-to_custom-docs-ui-assets-012",
+      "tutorial_security_simple-oauth2-009",
+      "advanced_websockets-006",
+      "advanced_settings-005"
+     ]
+    },
+    "hybrid": {
+     "doc": 1.0,
+     "quote": 1.0,
+     "rr": 0.3333333333333333,
+     "top": [
+      "advanced_strict-content-type-003",
+      "advanced_opentelemetry-005",
+      "advanced_strict-content-type-002",
+      "advanced_generate-clients-005",
+      "how-to_custom-docs-ui-assets-012"
+     ]
+    }
+   }
+  },
+  {
+   "id": "q24",
+   "type": "paraphrase",
+   "modes": {
+    "bm25": {
+     "doc": 0.0,
+     "quote": 0.0,
+     "rr": 0.0,
+     "top": [
+      "advanced_openapi-callbacks-001",
+      "deployment_docker-010",
+      "tutorial_index-001",
+      "tutorial_dependencies_index-011",
+      "tutorial_debugging-003"
+     ]
+    },
+    "dense": {
+     "doc": 1.0,
+     "quote": 0.0,
+     "rr": 0.0,
+     "top": [
+      "tutorial_request-form-models-003",
+      "tutorial_handling-errors-009",
+      "tutorial_request-forms-004",
+      "tutorial_query-param-models-003",
+      "tutorial_response-model-017"
+     ]
+    },
+    "hybrid": {
+     "doc": 0.0,
+     "quote": 0.0,
+     "rr": 0.0,
+     "top": [
+      "advanced_openapi-callbacks-001",
+      "tutorial_request-form-models-003",
+      "deployment_docker-010",
+      "tutorial_handling-errors-009",
+      "tutorial_index-001"
+     ]
+    }
+   }
+  },
+  {
+   "id": "q25",
+   "type": "mixed",
+   "modes": {
+    "bm25": {
+     "doc": 1.0,
+     "quote": 1.0,
+     "rr": 1.0,
+     "top": [
+      "tutorial_cors-005",
+      "tutorial_cors-006",
+      "tutorial_cors-004",
+      "advanced_middleware-004",
+      "tutorial_cookie-param-models-003"
+     ]
+    },
+    "dense": {
+     "doc": 1.0,
+     "quote": 1.0,
+     "rr": 0.5,
+     "top": [
+      "tutorial_cors-004",
+      "tutorial_cors-006",
+      "tutorial_cookie-param-models-004",
+      "tutorial_cors-005",
+      "tutorial_cookie-param-models-006"
+     ]
+    },
+    "hybrid": {
+     "doc": 1.0,
+     "quote": 1.0,
+     "rr": 0.5,
+     "top": [
+      "tutorial_cors-004",
+      "tutorial_cors-006",
+      "tutorial_cors-005",
+      "tutorial_cookie-param-models-003",
+      "tutorial_cookie-params-001"
+     ]
+    }
+   }
+  },
+  {
+   "id": "q26",
+   "type": "mixed",
+   "modes": {
+    "bm25": {
+     "doc": 1.0,
+     "quote": 1.0,
+     "rr": 1.0,
+     "top": [
+      "tutorial_header-params-003",
+      "tutorial_testing-005",
+      "tutorial_dependencies_dependencies-in-path-operation-decorators-002",
+      "tutorial_bigger-applications-006",
+      "advanced_behind-a-proxy-004"
+     ]
+    },
+    "dense": {
+     "doc": 1.0,
+     "quote": 1.0,
+     "rr": 1.0,
+     "top": [
+      "tutorial_header-params-003",
+      "tutorial_security_first-steps-007",
+      "tutorial_security_first-steps-009",
+      "tutorial_handling-errors-009",
+      "tutorial_security_simple-oauth2-006"
+     ]
+    },
+    "hybrid": {
+     "doc": 1.0,
+     "quote": 1.0,
+     "rr": 1.0,
+     "top": [
+      "tutorial_header-params-003",
+      "tutorial_security_first-steps-009",
+      "tutorial_handling-errors-003",
+      "tutorial_security_simple-oauth2-006",
+      "tutorial_security_first-steps-006"
+     ]
+    }
+   }
+  },
+  {
+   "id": "q27",
+   "type": "mixed",
+   "modes": {
+    "bm25": {
+     "doc": 1.0,
+     "quote": 1.0,
+     "rr": 1.0,
+     "top": [
+      "tutorial_body-updates-002",
+      "tutorial_response-model-016",
+      "tutorial_response-model-017",
+      "tutorial_body-updates-001",
+      "tutorial_body-multiple-params-005"
+     ]
+    },
+    "dense": {
+     "doc": 1.0,
+     "quote": 1.0,
+     "rr": 1.0,
+     "top": [
+      "tutorial_body-updates-002",
+      "tutorial_body-updates-001",
+      "tutorial_response-model-017",
+      "tutorial_body-updates-004",
+      "advanced_settings-012"
+     ]
+    },
+    "hybrid": {
+     "doc": 1.0,
+     "quote": 1.0,
+     "rr": 1.0,
+     "top": [
+      "tutorial_body-updates-002",
+      "tutorial_body-updates-001",
+      "tutorial_response-model-017",
+      "deployment_docker-011",
+      "tutorial_response-model-016"
+     ]
+    }
+   }
+  },
+  {
+   "id": "q28",
+   "type": "mixed",
+   "modes": {
+    "bm25": {
+     "doc": 1.0,
+     "quote": 1.0,
+     "rr": 0.2,
+     "top": [
+      "tutorial_handling-errors-002",
+      "tutorial_dependencies_dependencies-with-yield-009",
+      "tutorial_dependencies_dependencies-with-yield-007",
+      "tutorial_dependencies_dependencies-with-yield-006",
+      "advanced_websockets-005"
+     ]
+    },
+    "dense": {
+     "doc": 0.0,
+     "quote": 0.0,
+     "rr": 0.0,
+     "top": [
+      "tutorial_handling-errors-002",
+      "tutorial_handling-errors-003",
+      "tutorial_handling-errors-008",
+      "tutorial_dependencies_dependencies-with-yield-010",
+      "tutorial_dependencies_dependencies-with-yield-006"
+     ]
+    },
+    "hybrid": {
+     "doc": 1.0,
+     "quote": 1.0,
+     "rr": 0.2,
+     "top": [
+      "tutorial_handling-errors-002",
+      "tutorial_dependencies_dependencies-with-yield-006",
+      "tutorial_dependencies_dependencies-with-yield-009",
+      "tutorial_dependencies_dependencies-with-yield-007",
+      "advanced_websockets-005"
+     ]
+    }
+   }
+  },
+  {
+   "id": "q29",
+   "type": "mixed",
+   "modes": {
+    "bm25": {
+     "doc": 1.0,
+     "quote": 1.0,
+     "rr": 1.0,
+     "top": [
+      "tutorial_response-status-code-002",
+      "tutorial_body-multiple-params-004",
+      "tutorial_body-multiple-params-006",
+      "advanced_request-body-limits-002",
+      "tutorial_body-nested-models-001"
+     ]
+    },
+    "dense": {
+     "doc": 0.0,
+     "quote": 0.0,
+     "rr": 0.0,
+     "top": [
+      "advanced_custom-response-006",
+      "tutorial_dependencies_dependencies-with-yield-010",
+      "advanced_path-operation-advanced-configuration-004",
+      "advanced_custom-response-007",
+      "advanced_request-body-limits-001"
+     ]
+    },
+    "hybrid": {
+     "doc": 1.0,
+     "quote": 1.0,
+     "rr": 0.25,
+     "top": [
+      "tutorial_body-multiple-params-006",
+      "advanced_request-body-limits-001",
+      "advanced_custom-response-006",
+      "tutorial_response-status-code-002",
+      "tutorial_body-multiple-params-004"
+     ]
+    }
+   }
+  },
+  {
+   "id": "q30",
+   "type": "mixed",
+   "modes": {
+    "bm25": {
+     "doc": 1.0,
+     "quote": 1.0,
+     "rr": 0.2,
+     "top": [
+      "environment-variables-001",
+      "advanced_settings-001",
+      "how-to_conditional-openapi-001",
+      "advanced_settings-002",
+      "how-to_conditional-openapi-002"
+     ]
+    },
+    "dense": {
+     "doc": 1.0,
+     "quote": 1.0,
+     "rr": 1.0,
+     "top": [
+      "how-to_conditional-openapi-002",
+      "tutorial_metadata-008",
+      "how-to_custom-docs-ui-assets-009",
+      "advanced_settings-011",
+      "how-to_conditional-openapi-001"
+     ]
+    },
+    "hybrid": {
+     "doc": 1.0,
+     "quote": 1.0,
+     "rr": 1.0,
+     "top": [
+      "how-to_conditional-openapi-002",
+      "advanced_settings-001",
+      "how-to_conditional-openapi-001",
+      "environment-variables-001",
+      "tutorial_metadata-008"
+     ]
+    }
+   }
+  },
+  {
+   "id": "q31",
+   "type": "mixed",
+   "modes": {
+    "bm25": {
+     "doc": 1.0,
+     "quote": 1.0,
+     "rr": 1.0,
+     "top": [
+      "tutorial_query-params-002",
+      "tutorial_query-params-001",
+      "advanced_request-body-limits-002",
+      "advanced_request-body-limits-003",
+      "tutorial_query-params-006"
+     ]
+    },
+    "dense": {
+     "doc": 1.0,
+     "quote": 1.0,
+     "rr": 1.0,
+     "top": [
+      "tutorial_query-params-002",
+      "advanced_advanced-dependencies-008",
+      "tutorial_query-params-001",
+      "tutorial_frontend-004",
+      "tutorial_query-param-models-003"
+     ]
+    },
+    "hybrid": {
+     "doc": 1.0,
+     "quote": 1.0,
+     "rr": 1.0,
+     "top": [
+      "tutorial_query-params-002",
+      "tutorial_query-params-001",
+      "advanced_advanced-dependencies-008",
+      "advanced_request-body-limits-003",
+      "advanced_request-body-limits-002"
+     ]
+    }
+   }
+  },
+  {
+   "id": "q32",
+   "type": "mixed",
+   "modes": {
+    "bm25": {
+     "doc": 1.0,
+     "quote": 1.0,
+     "rr": 1.0,
+     "top": [
+      "tutorial_query-params-str-validations-004",
+      "tutorial_query-params-str-validations-002",
+      "tutorial_query-params-str-validations-003",
+      "tutorial_query-params-str-validations-005",
+      "tutorial_query-params-str-validations-006"
+     ]
+    },
+    "dense": {
+     "doc": 1.0,
+     "quote": 1.0,
+     "rr": 1.0,
+     "top": [
+      "tutorial_query-params-str-validations-004",
+      "tutorial_query-params-str-validations-002",
+      "tutorial_query-params-str-validations-003",
+      "tutorial_path-params-numeric-validations-005",
+      "tutorial_query-params-str-validations-006"
+     ]
+    },
+    "hybrid": {
+     "doc": 1.0,
+     "quote": 1.0,
+     "rr": 1.0,
+     "top": [
+      "tutorial_query-params-str-validations-004",
+      "tutorial_query-params-str-validations-002",
+      "tutorial_query-params-str-validations-003",
+      "tutorial_query-params-str-validations-005",
+      "tutorial_query-params-str-validations-006"
+     ]
+    }
+   }
+  },
+  {
+   "id": "q33",
+   "type": "mixed",
+   "modes": {
+    "bm25": {
+     "doc": 1.0,
+     "quote": 1.0,
+     "rr": 1.0,
+     "top": [
+      "how-to_configure-swagger-ui-003",
+      "tutorial_dependencies_dependencies-with-yield-006",
+      "async-003",
+      "how-to_separate-openapi-schemas-001",
+      "advanced_response-change-status-code-001"
+     ]
+    },
+    "dense": {
+     "doc": 1.0,
+     "quote": 1.0,
+     "rr": 1.0,
+     "top": [
+      "how-to_configure-swagger-ui-003",
+      "how-to_configure-swagger-ui-002",
+      "tutorial_index-002",
+      "deployment_server-workers-003",
+      "tutorial_bigger-applications-020"
+     ]
+    },
+    "hybrid": {
+     "doc": 1.0,
+     "quote": 1.0,
+     "rr": 1.0,
+     "top": [
+      "how-to_configure-swagger-ui-003",
+      "how-to_configure-swagger-ui-002",
+      "tutorial_dependencies_dependencies-with-yield-006",
+      "async-003",
+      "tutorial_index-002"
+     ]
+    }
+   }
+  },
+  {
+   "id": "q34",
+   "type": "mixed",
+   "modes": {
+    "bm25": {
+     "doc": 1.0,
+     "quote": 1.0,
+     "rr": 1.0,
+     "top": [
+      "tutorial_handling-errors-003",
+      "tutorial_handling-errors-009",
+      "tutorial_handling-errors-002",
+      "python-types-009",
+      "tutorial_dependencies_dependencies-with-yield-006"
+     ]
+    },
+    "dense": {
+     "doc": 1.0,
+     "quote": 1.0,
+     "rr": 1.0,
+     "top": [
+      "tutorial_handling-errors-003",
+      "tutorial_handling-errors-008",
+      "tutorial_handling-errors-009",
+      "tutorial_handling-errors-002",
+      "tutorial_dependencies_dependencies-with-yield-010"
+     ]
+    },
+    "hybrid": {
+     "doc": 1.0,
+     "quote": 1.0,
+     "rr": 1.0,
+     "top": [
+      "tutorial_handling-errors-003",
+      "tutorial_handling-errors-009",
+      "tutorial_handling-errors-002",
+      "tutorial_handling-errors-008",
+      "tutorial_dependencies_dependencies-with-yield-006"
+     ]
+    }
+   }
+  },
+  {
+   "id": "q35",
+   "type": "mixed",
+   "modes": {
+    "bm25": {
+     "doc": 1.0,
+     "quote": 1.0,
+     "rr": 0.3333333333333333,
+     "top": [
+      "deployment_index-001",
+      "tutorial_security_first-steps-009",
+      "tutorial_extra-data-types-002",
+      "advanced_stream-data-003",
+      "tutorial_dependencies_dependencies-with-yield-002"
+     ]
+    },
+    "dense": {
+     "doc": 0.0,
+     "quote": 0.0,
+     "rr": 0.0,
+     "top": [
+      "tutorial_middleware-003",
+      "advanced_response-cookies-001",
+      "advanced_response-directly-003",
+      "advanced_response-change-status-code-002",
+      "advanced_additional-responses-002"
+     ]
+    },
+    "hybrid": {
+     "doc": 0.0,
+     "quote": 0.0,
+     "rr": 0.0,
+     "top": [
+      "deployment_index-001",
+      "tutorial_middleware-003",
+      "advanced_response-cookies-001",
+      "tutorial_security_first-steps-009",
+      "advanced_response-directly-003"
+     ]
+    }
+   }
+  },
+  {
+   "id": "q36",
+   "type": "mixed",
+   "modes": {
+    "bm25": {
+     "doc": 1.0,
+     "quote": 1.0,
+     "rr": 0.3333333333333333,
+     "top": [
+      "advanced_opentelemetry-010",
+      "tutorial_dependencies_index-002",
+      "deployment_https-004",
+      "tutorial_response-status-code-002",
+      "tutorial_sql-databases-005"
+     ]
+    },
+    "dense": {
+     "doc": 0.0,
+     "quote": 0.0,
+     "rr": 0.0,
+     "top": [
+      "advanced_opentelemetry-010",
+      "tutorial_query-params-006",
+      "tutorial_query-params-str-validations-010",
+      "tutorial_path-params-numeric-validations-003",
+      "tutorial_body-003"
+     ]
+    },
+    "hybrid": {
+     "doc": 1.0,
+     "quote": 1.0,
+     "rr": 0.25,
+     "top": [
+      "advanced_opentelemetry-010",
+      "tutorial_dependencies_index-002",
+      "tutorial_query-params-006",
+      "deployment_https-004",
+      "tutorial_query-params-str-validations-010"
+     ]
+    }
+   }
+  }
+ ]
+}

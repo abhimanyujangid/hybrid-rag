@@ -4,7 +4,8 @@ from pydantic_settings import BaseSettings, SettingsConfigDict
 
 class Settings(BaseSettings):
     # Models (kept in config because model names go out of date quickly)
-    llm_model: str = ""
+    llm_model: str = "qwen2.5:7b"
+    ollama_url: str = "http://127.0.0.1:11434"
     embedding_model: str = "BAAI/bge-small-en-v1.5"
 
     # Chunking

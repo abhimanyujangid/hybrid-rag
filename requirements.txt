@@ -1,2 +1,3 @@
 pydantic-settings
 pytest
+rank-bm25

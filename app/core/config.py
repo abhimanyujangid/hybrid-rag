@@ -18,6 +18,9 @@ class Settings(BaseSettings):
     final_top_k: int = 5
     rrf_k: int = 60
     reranker_enabled: bool = False
+    reranker_model: str = "Xenova/ms-marco-MiniLM-L-6-v2"
+    rerank_candidates: int = 20
+    contextual_prefix_enabled: bool = False
 
     # Read from .env; ignore unknown keys instead of raising an error
     model_config = SettingsConfigDict(env_file=".env", extra="ignore")

@@ -8,6 +8,7 @@ from pathlib import Path
 
 from app.core.config import settings
 from app.ingestion.chunker import chunk_document
+from app.ingestion.contextualizer import add_context
 from app.ingestion.loader import load_documents
 from app.ingestion.tokens import token_counter
 
@@ -17,11 +18,12 @@ DATA = Path(__file__).resolve().parents[2] / "data"
 def build_chunks(size: int, overlap: int) -> list[dict]:
     documents = load_documents(DATA / "documents")
     count_tokens = token_counter()
-    return [
+    chunks = [
         chunk
         for document in documents
         for chunk in chunk_document(document, size, overlap, count_tokens, settings.chunk_max_tokens)
     ]
+    return add_context(chunks) if settings.contextual_prefix_enabled else chunks
 
 
 def main() -> None:

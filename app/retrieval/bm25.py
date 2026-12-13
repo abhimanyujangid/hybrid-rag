@@ -10,6 +10,7 @@ from pathlib import Path
 from rank_bm25 import BM25Okapi
 
 from app.core.config import settings
+from app.ingestion.contextualizer import search_text
 
 DATA = Path(__file__).resolve().parents[2] / "data"
 CHUNKS_PATH = DATA / "chunks.jsonl"
@@ -54,7 +55,7 @@ class BM25Index:
     @classmethod
     def from_chunks(cls, chunks: list[dict], tokenizer: str = "identifiers") -> "BM25Index":
         tokenize = TOKENIZERS[tokenizer]
-        return cls([c["chunk_id"] for c in chunks], [tokenize(c["text"]) for c in chunks], tokenizer)
+        return cls([c["chunk_id"] for c in chunks], [tokenize(search_text(c)) for c in chunks], tokenizer)
 
     def search(self, query: str, k: int = settings.bm25_top_k) -> list[str]:
         """Return up to k chunk ids, best first. Chunks sharing no word with the query are left out."""

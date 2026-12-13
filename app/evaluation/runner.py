@@ -1,6 +1,9 @@
 """Compare BM25, dense and hybrid retrieval on the golden set.
 
-Usage: python -m app.evaluation.runner [--save-baseline]
+Usage: python -m app.evaluation.runner [--save-baseline | --heldout]
+
+--heldout is the final check on questions that were never used for tuning. It
+only reports totals, and leaves the baseline alone.
 
 A question is a "quote" hit when a top-5 chunk of the expected document holds the
 expected quote, and a "doc" hit when any top-5 chunk is from that document.
@@ -19,6 +22,7 @@ from app.retrieval.fusion import rrf
 
 EVALS = Path(__file__).resolve().parents[2] / "evals"
 GOLDEN_PATH = EVALS / "golden_set.json"
+HELDOUT_PATH = EVALS / "heldout.json"
 RESULTS = EVALS / "results"
 BASELINE_PATH = RESULTS / "baseline.json"
 MODES = ["bm25", "dense", "hybrid"]
@@ -26,9 +30,9 @@ TYPES = ["exact_id", "paraphrase", "mixed", "all"]
 RRF_KS = [10, 60, 100]
 
 
-def load_questions() -> list[dict]:
+def load_questions(path: Path = GOLDEN_PATH) -> list[dict]:
     """Answerable questions only: unanswerable ones have no chunk to retrieve."""
-    return [q for q in json.loads(GOLDEN_PATH.read_text(encoding="utf-8")) if q["expected_doc"]]
+    return [q for q in json.loads(path.read_text(encoding="utf-8")) if q["expected_doc"]]
 
 
 def score(ranked: list[str], question: dict, chunks_by_id: dict) -> dict:
@@ -72,14 +76,17 @@ def print_table(summaries: dict) -> None:
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("--save-baseline", action="store_true", help="accept this run as the new baseline")
+    parser.add_argument("--heldout", action="store_true", help="final check on the held-out set")
     args = parser.parse_args()
+    if args.heldout and args.save_baseline:
+        parser.error("the baseline is always built from the golden set")
 
     chunks = read_chunks()
     chunks_by_id = {c["chunk_id"]: c for c in chunks}
     bm25 = BM25Index.from_chunks(chunks)
     dense = open_index(chunks)
     rows, candidates = [], []
-    for question in load_questions():
+    for question in load_questions(HELDOUT_PATH if args.heldout else GOLDEN_PATH):
         lists = [
             bm25.search(question["question"], settings.bm25_top_k),
             dense.search(question["question"], settings.dense_top_k),
@@ -95,6 +102,12 @@ def main() -> None:
 
     summaries = {mode: summarize(rows, mode) for mode in MODES}
     print_table(summaries)
+
+    if args.heldout:
+        RESULTS.mkdir(exist_ok=True)
+        report = {"questions_scored": len(rows), "summary": summaries}
+        (RESULTS / "heldout.json").write_text(json.dumps(report, indent=1), encoding="utf-8")
+        return
 
     wins = [r["id"] for r in rows
             if r["modes"]["hybrid"]["quote"] and not r["modes"]["bm25"]["quote"] and not r["modes"]["dense"]["quote"]]

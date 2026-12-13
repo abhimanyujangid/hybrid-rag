@@ -12,6 +12,7 @@ from typing import Protocol
 from qdrant_client import QdrantClient, models
 
 from app.core.config import settings
+from app.ingestion.contextualizer import search_text
 from app.retrieval.bm25 import DATA, read_chunks
 
 STORE_PATH = DATA / "vector_store"
@@ -42,7 +43,7 @@ class FastEmbedder:
 
 def fingerprint(chunks: list[dict], model_name: str) -> str:
     """Changes when the model or any chunk changes, so we know when to rebuild."""
-    content = [model_name] + [[c["chunk_id"], c["text"]] for c in chunks]
+    content = [model_name] + [[c["chunk_id"], search_text(c)] for c in chunks]
     return hashlib.sha256(json.dumps(content).encode("utf-8")).hexdigest()
 
 
@@ -57,7 +58,7 @@ class DenseIndex:
         """Replace the collection with these chunks. Running it again adds no duplicates."""
         if not chunks:
             raise ValueError("cannot build an index without chunks")
-        vectors = self.embedder.embed_documents([c["text"] for c in chunks])
+        vectors = self.embedder.embed_documents([search_text(c) for c in chunks])
         if self.client.collection_exists(COLLECTION):
             self.client.delete_collection(COLLECTION)
         self.client.create_collection(

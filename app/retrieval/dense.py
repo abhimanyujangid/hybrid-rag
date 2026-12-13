@@ -91,7 +91,16 @@ def open_index(chunks: list[dict], store: Path = STORE_PATH) -> DenseIndex:
     Qdrant's local mode allows one process at a time to open the store.
     """
     store.mkdir(parents=True, exist_ok=True)
-    index = DenseIndex(QdrantClient(path=str(store)), FastEmbedder())
+    try:
+        client = QdrantClient(path=str(store))
+    except RuntimeError as error:
+        if "already accessed" not in str(error):
+            raise
+        raise SystemExit(
+            "The vector store is open in another run (an answer, search or evaluation command). "
+            "Wait for it to finish, then try again."
+        ) from None
+    index = DenseIndex(client, FastEmbedder())
     saved = store / "fingerprint.txt"
     current = fingerprint(chunks, settings.embedding_model)
     stale = not saved.exists() or saved.read_text() != current

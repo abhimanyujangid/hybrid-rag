@@ -1,0 +1,769 @@
+{
+ "model": "qwen2.5:7b",
+ "summary": {
+  "questions": 40,
+  "first_try_quotes": 26,
+  "first_try_quotes_verified": 22,
+  "answers_with_a_bad_quote_first_try": 4,
+  "regenerated": 5,
+  "answerable": 36,
+  "answerable_grounded": 23,
+  "answerable_cited_expected_doc": 23,
+  "answerable_refused": 9,
+  "unanswerable": 4,
+  "unanswerable_refused": 4
+ },
+ "questions": [
+  {
+   "id": "q01",
+   "type": "exact_id",
+   "expected_doc": "tutorial_background-tasks.md",
+   "answer_is_refusal": false,
+   "answer": ".add_task()",
+   "citations": [],
+   "grounded": false,
+   "attempts": [
+    {
+     "citations": 1,
+     "rejected": [
+      ".add_task()"
+     ]
+    },
+    {
+     "citations": 1,
+     "rejected": [
+      ".add_task()"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q02",
+   "type": "exact_id",
+   "expected_doc": "tutorial_cors.md",
+   "answer_is_refusal": false,
+   "answer": "The default value of `allow_methods` is `['GET']`. You can use `['*']` to allow all standard methods.",
+   "citations": [
+    {
+     "doc": "tutorial_cors.md",
+     "quote": "* `allow_methods` - A list of HTTP methods that should be allowed for cross-origin requests. Defaults to `['GET']`. You can use `['*']` to allow all standard methods."
+    }
+   ],
+   "grounded": true,
+   "attempts": [
+    {
+     "citations": 1,
+     "rejected": []
+    }
+   ]
+  },
+  {
+   "id": "q03",
+   "type": "exact_id",
+   "expected_doc": "tutorial_cors.md",
+   "answer_is_refusal": false,
+   "answer": "False",
+   "citations": [
+    {
+     "doc": "tutorial_cors.md",
+     "quote": "* `allow_credentials` - Indicate that cookies should be supported for cross-origin requests. Defaults to `False`."
+    }
+   ],
+   "grounded": true,
+   "attempts": [
+    {
+     "citations": 1,
+     "rejected": []
+    }
+   ]
+  },
+  {
+   "id": "q04",
+   "type": "exact_id",
+   "expected_doc": "advanced_request-body-limits.md",
+   "answer_is_refusal": false,
+   "answer": "1,000",
+   "citations": [
+    {
+     "doc": "advanced_request-body-limits.md",
+     "quote": "* `max_fields` sets the maximum number of text fields. The default is 1,000."
+    }
+   ],
+   "grounded": true,
+   "attempts": [
+    {
+     "citations": 1,
+     "rejected": []
+    }
+   ]
+  },
+  {
+   "id": "q05",
+   "type": "exact_id",
+   "expected_doc": "advanced_security_http-basic-auth.md",
+   "answer_is_refusal": false,
+   "answer": "For this, use the Python standard module [`secrets`](https://docs.python.org/3/library/secrets.html) to check the username and password.",
+   "citations": [
+    {
+     "doc": "advanced_security_http-basic-auth.md",
+     "quote": "For this, use the Python standard module [`secrets`](https://docs.python.org/3/library/secrets.html) to check the username and password."
+    }
+   ],
+   "grounded": true,
+   "attempts": [
+    {
+     "citations": 1,
+     "rejected": []
+    }
+   ]
+  },
+  {
+   "id": "q06",
+   "type": "exact_id",
+   "expected_doc": "how-to_configure-swagger-ui.md",
+   "answer_is_refusal": false,
+   "answer": "To disable `deepLinking` you could pass these settings to `swagger_ui_parameters`:",
+   "citations": [],
+   "grounded": false,
+   "attempts": [
+    {
+     "citations": 1,
+     "rejected": [
+      "To disable `deepLinking` you could pass these settings to `swagger_ui_parameters`:"
+     ]
+    },
+    {
+     "citations": 1,
+     "rejected": [
+      "To disable `deepLinking` you could pass these settings to `swagger_ui_parameters`:"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q07",
+   "type": "exact_id",
+   "expected_doc": "tutorial_metadata.md",
+   "answer_is_refusal": false,
+   "answer": "a `str` with the same tag name you use in the `tags` parameter in your *path operations* and `APIRouter`s.",
+   "citations": [
+    {
+     "doc": "tutorial_metadata.md",
+     "quote": "* `name` (**required**): a `str` with the same tag name you use in the `tags` parameter in your *path operations* and `APIRouter`s."
+    }
+   ],
+   "grounded": true,
+   "attempts": [
+    {
+     "citations": 1,
+     "rejected": []
+    }
+   ]
+  },
+  {
+   "id": "q08",
+   "type": "exact_id",
+   "expected_doc": "advanced_testing-lifespan.md",
+   "answer_is_refusal": false,
+   "answer": "Give the app's HTTP client a `MockTransport` that calls `github_response()` for each outgoing request.",
+   "citations": [
+    {
+     "doc": "advanced_testing-lifespan.md",
+     "quote": "Give the app's HTTP client a `MockTransport` that calls `github_response()` for each outgoing request."
+    }
+   ],
+   "grounded": true,
+   "attempts": [
+    {
+     "citations": 1,
+     "rejected": []
+    }
+   ]
+  },
+  {
+   "id": "q09",
+   "type": "exact_id",
+   "expected_doc": "tutorial_security_oauth2-jwt.md",
+   "answer_is_refusal": true,
+   "answer": "I don't know based on the documents.",
+   "citations": [],
+   "grounded": false,
+   "attempts": [
+    {
+     "citations": 0,
+     "rejected": []
+    }
+   ]
+  },
+  {
+   "id": "q10",
+   "type": "exact_id",
+   "expected_doc": "advanced_websockets.md",
+   "answer_is_refusal": false,
+   "answer": "When a WebSocket connection is closed, the `await websocket.receive_text()` will raise a `WebSocketDisconnect` exception",
+   "citations": [
+    {
+     "doc": "advanced_websockets.md",
+     "quote": "When a WebSocket connection is closed, the `await websocket.receive_text()` will raise a `WebSocketDisconnect` exception, which you can then catch and handle like in this example."
+    }
+   ],
+   "grounded": true,
+   "attempts": [
+    {
+     "citations": 1,
+     "rejected": []
+    }
+   ]
+  },
+  {
+   "id": "q11",
+   "type": "exact_id",
+   "expected_doc": "tutorial_debugging.md",
+   "answer_is_refusal": false,
+   "answer": "The main purpose of the `__name__ == '__main__'` is to have some code that is executed when your file is called with:",
+   "citations": [],
+   "grounded": false,
+   "attempts": [
+    {
+     "citations": 1,
+     "rejected": [
+      "The main purpose of the `__name__ == '__main__'` is to have some code that is executed when your file is called with:\n\n<div class=\"termy\">\n\n```console\n$ uv run python myapp.py\n```\n\n</div>\n\nbut is not called when another file imports it, like in:\n\n```Python\nfrom myapp import app\n```"
+     ]
+    },
+    {
+     "citations": 1,
+     "rejected": [
+      "The main purpose of the `__name__ == '__main__'` is to have some code that is executed when your file is called with:"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q12",
+   "type": "exact_id",
+   "expected_doc": "tutorial_path-params.md",
+   "answer_is_refusal": false,
+   "answer": "Because *path operations* are evaluated in order, you need to make sure that the path for `/users/me` is declared before the one for `/users/{user_id}`:",
+   "citations": [
+    {
+     "doc": "tutorial_path-params.md",
+     "quote": "Because *path operations* are evaluated in order, you need to make sure that the path for `/users/me` is declared before the one for `/users/{user_id}`:"
+    }
+   ],
+   "grounded": true,
+   "attempts": [
+    {
+     "citations": 1,
+     "rejected": []
+    }
+   ]
+  },
+  {
+   "id": "q13",
+   "type": "paraphrase",
+   "expected_doc": "tutorial_background-tasks.md",
+   "answer_is_refusal": false,
+   "answer": "You can return the response right away and send the email notification in the background.",
+   "citations": [
+    {
+     "doc": "tutorial_background-tasks.md",
+     "quote": "* Email notifications sent after performing an action:\n    * As connecting to an email server and sending an email tends to be \"slow\" (several seconds), you can return the response right away and send the email notification in the background."
+    }
+   ],
+   "grounded": true,
+   "attempts": [
+    {
+     "citations": 1,
+     "rejected": []
+    }
+   ]
+  },
+  {
+   "id": "q14",
+   "type": "paraphrase",
+   "expected_doc": "tutorial_cors.md",
+   "answer_is_refusal": false,
+   "answer": "So, let's say you have a frontend running in your browser at `http://localhost:8080`, and its JavaScript is trying to communicate with a backend running at `http://localhost` (because we don't specify a port, the browser will assume the default port `80`).\nThen, the browser will send an HTTP `OPTIONS` request to the `:80`-backend, and if the backend sends the appropriate headers authorizing the communication from this different origin (`http://localhost:8080`) then the `:8080`-browser will let the JavaScript in the frontend send its request to the `:80`-backend.\nTo achieve this, the `:80`-backend must have a list of \"allowed origins\".\nIn this case, the list would have to include `http://localhost:8080` for the `:8080`-frontend to work correctly.",
+   "citations": [
+    {
+     "doc": "tutorial_cors.md",
+     "quote": "So, let's say you have a frontend running in your browser at `http://localhost:8080`, and its JavaScript is trying to communicate with a backend running at `http://localhost` (because we don't specify a port, the browser will assume the default port `80`).\nThen, the browser will send an HTTP `OPTIONS` request to the `:80`-backend, and if the backend sends the appropriate headers authorizing the communication from this different origin (`http://localhost:8080`) then the `:8080`-browser will let the JavaScript in the frontend send its request to the `:80`-backend.\nTo achieve this, the `:80`-backend must have a list of \"allowed origins\".\nIn this case, the list would have to include `http://localhost:8080` for the `:8080`-frontend to work correctly."
+    }
+   ],
+   "grounded": true,
+   "attempts": [
+    {
+     "citations": 1,
+     "rejected": []
+    }
+   ]
+  },
+  {
+   "id": "q15",
+   "type": "paraphrase",
+   "expected_doc": "tutorial_middleware.md",
+   "answer_is_refusal": false,
+   "answer": "The *outermost* middleware runs first.",
+   "citations": [
+    {
+     "doc": "tutorial_middleware.md",
+     "quote": "On the request path, the *outermost* middleware runs first."
+    }
+   ],
+   "grounded": true,
+   "attempts": [
+    {
+     "citations": 1,
+     "rejected": []
+    }
+   ]
+  },
+  {
+   "id": "q16",
+   "type": "paraphrase",
+   "expected_doc": "tutorial_body-updates.md",
+   "answer_is_refusal": false,
+   "answer": "The `HeroUpdate` *data model* is somewhat special, it has **all the same fields** that would be needed to create a new hero, but all the fields are **optional** (they all have a default value of `None`). This way, when you update a hero, you can send just the fields that you want to update.",
+   "citations": [],
+   "grounded": false,
+   "attempts": [
+    {
+     "citations": 1,
+     "rejected": [
+      "The `HeroUpdate` *data model* is somewhat special, it has **all the same fields** that would be needed to create a new hero, but all the fields are **optional** (they all have a default value of `None`). This way, when you update a hero, you can send just the fields that you want to update."
+     ]
+    },
+    {
+     "citations": 1,
+     "rejected": [
+      "The `HeroUpdate` *data model* is somewhat special, it has **all the same fields** that would be needed to create a new hero, but all the fields are **optional** (they all have a default value of `None`). This way, when you update a hero, you can send just the fields that you want to update."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q17",
+   "type": "paraphrase",
+   "expected_doc": "deployment_docker.md",
+   "answer_is_refusal": false,
+   "answer": "A container image is a static version of all the files, environment variables, and the default command/program that should be present in a container. In contrast to a 'container image' that is the stored static contents, a 'container' normally refers to the running instance, the thing that is being executed.",
+   "citations": [
+    {
+     "doc": "deployment_docker.md",
+     "quote": "A container image is a **static** version of all the files, environment variables, and the default command/program that should be present in a container. **Static** here means that the container **image** is not running, it's not being executed, it's only the packaged files and metadata."
+    }
+   ],
+   "grounded": true,
+   "attempts": [
+    {
+     "citations": 1,
+     "rejected": []
+    }
+   ]
+  },
+  {
+   "id": "q18",
+   "type": "paraphrase",
+   "expected_doc": "tutorial_security_oauth2-jwt.md",
+   "answer_is_refusal": true,
+   "answer": "I don't know based on the documents.",
+   "citations": [],
+   "grounded": false,
+   "attempts": [
+    {
+     "citations": 0,
+     "rejected": []
+    }
+   ]
+  },
+  {
+   "id": "q19",
+   "type": "paraphrase",
+   "expected_doc": "advanced_request-body-limits.md",
+   "answer_is_refusal": true,
+   "answer": "I don't know based on the documents.",
+   "citations": [],
+   "grounded": false,
+   "attempts": [
+    {
+     "citations": 0,
+     "rejected": []
+    }
+   ]
+  },
+  {
+   "id": "q20",
+   "type": "paraphrase",
+   "expected_doc": "advanced_templates.md",
+   "answer_is_refusal": true,
+   "answer": "I don't know based on the documents.",
+   "citations": [],
+   "grounded": false,
+   "attempts": [
+    {
+     "citations": 0,
+     "rejected": []
+    }
+   ]
+  },
+  {
+   "id": "q21",
+   "type": "paraphrase",
+   "expected_doc": "async.md",
+   "answer_is_refusal": true,
+   "answer": "I don't know based on the documents.",
+   "citations": [],
+   "grounded": false,
+   "attempts": [
+    {
+     "citations": 0,
+     "rejected": []
+    }
+   ]
+  },
+  {
+   "id": "q22",
+   "type": "paraphrase",
+   "expected_doc": "tutorial_bigger-applications.md",
+   "answer_is_refusal": false,
+   "answer": "To move groups of routes into their own modules, you can use `APIRouter`. For example, if the file dedicated to handling just users is the submodule at `/app/routers/users.py`, you can create the *path operations* for that module using `APIRouter`. This allows you to keep the *path operations* related to your users separated from the rest of the code, helping to keep it organized.",
+   "citations": [
+    {
+     "doc": "tutorial_bigger-applications.md",
+     "quote": "You want to have the *path operations* related to your users separated from the rest of the code, to keep it organized.\nBut it's still part of the same **FastAPI** application/web API (it's part of the same \"Python Package\").\nYou can create the *path operations* for that module using `APIRouter`."
+    }
+   ],
+   "grounded": true,
+   "attempts": [
+    {
+     "citations": 1,
+     "rejected": []
+    }
+   ]
+  },
+  {
+   "id": "q23",
+   "type": "paraphrase",
+   "expected_doc": "advanced_strict-content-type.md",
+   "answer_is_refusal": false,
+   "answer": "Then one of your users could install it and run it locally. Then they could open a malicious website, e.g. something like\n```\nhttps://evilhackers.example.com\n```\nAnd that malicious website sends requests using `fetch()` with a `Blob` body to the local API at\n```\nhttp://localhost:8000/v1/agents/multivac\n```\nIn this example, the request has no `Content-Type` header or other headers that would trigger a CORS preflight. The local API accepts requests without credentials because it trusts access from the local network.\nThen the malicious website could make the local AI agent send angry messages to the user's ex-boss... or worse. \ud83d\ude05",
+   "citations": [
+    {
+     "doc": "advanced_strict-content-type.md",
+     "quote": "Then one of your users could install it and run it locally. Then they could open a malicious website, e.g. something like\n```\nhttps://evilhackers.example.com\n```\nAnd that malicious website sends requests using `fetch()` with a `Blob` body to the local API at\n```\nhttp://localhost:8000/v1/agents/multivac\n```\nIn this example, the request has no `Content-Type` header or other headers that would trigger a CORS preflight. The local API accepts requests without credentials because it trusts access from the local network.\nThen the malicious website could make the local AI agent send angry messages to the user's ex-boss... or worse. \ud83d\ude05"
+    }
+   ],
+   "grounded": true,
+   "attempts": [
+    {
+     "citations": 1,
+     "rejected": []
+    }
+   ]
+  },
+  {
+   "id": "q24",
+   "type": "paraphrase",
+   "expected_doc": "tutorial_response-model.md",
+   "answer_is_refusal": true,
+   "answer": "I don't know based on the documents.",
+   "citations": [],
+   "grounded": false,
+   "attempts": [
+    {
+     "citations": 0,
+     "rejected": []
+    }
+   ]
+  },
+  {
+   "id": "q25",
+   "type": "mixed",
+   "expected_doc": "tutorial_cors.md",
+   "answer_is_refusal": false,
+   "answer": "None of `allow_origins`, `allow_methods` and `allow_headers` can be set to `['*']` if `allow_credentials` is set to `True`. All of them must be [explicitly specified](https://developer.mozilla.org/en-US/docs/Web/HTTP/CORS#credentialed_requests_and_wildcards).",
+   "citations": [
+    {
+     "doc": "tutorial_cors.md",
+     "quote": "None of `allow_origins`, `allow_methods` and `allow_headers` can be set to `['*']` if `allow_credentials` is set to `True`. All of them must be [explicitly specified](https://developer.mozilla.org/en-US/docs/Web/HTTP/CORS#credentialed_requests_and_wildcards)."
+    }
+   ],
+   "grounded": true,
+   "attempts": [
+    {
+     "citations": 1,
+     "rejected": []
+    }
+   ]
+  },
+  {
+   "id": "q26",
+   "type": "mixed",
+   "expected_doc": "tutorial_header-params.md",
+   "answer_is_refusal": false,
+   "answer": "You can define those cases using a list in the type declaration. You will receive all the values from the duplicate header as a Python `list`.",
+   "citations": [
+    {
+     "doc": "tutorial_header-params.md",
+     "quote": "You can define those cases using a list in the type declaration.\nYou will receive all the values from the duplicate header as a Python `list`."
+    }
+   ],
+   "grounded": true,
+   "attempts": [
+    {
+     "citations": 1,
+     "rejected": []
+    }
+   ]
+  },
+  {
+   "id": "q27",
+   "type": "mixed",
+   "expected_doc": "tutorial_body-updates.md",
+   "answer_is_refusal": false,
+   "answer": "That means that if you want to update the item `bar` using `PUT` with a body containing:\n```Python\n{\n    \"name\": \"Barz\",\n    \"price\": 3,\n    \"description\": None,\n}\n```\nbecause it doesn't include the already stored attribute `",
+   "citations": [
+    {
+     "doc": "tutorial_body-updates.md",
+     "quote": "That means that if you want to update the item `bar` using `PUT` with a body containing:\n```Python\n{\n    \"name\": \"Barz\",\n    \"price\": 3,\n    \"description\": None,\n}\n```\nbecause it doesn't include the already stored attribute `"
+    }
+   ],
+   "grounded": true,
+   "attempts": [
+    {
+     "citations": 1,
+     "rejected": []
+    }
+   ]
+  },
+  {
+   "id": "q28",
+   "type": "mixed",
+   "expected_doc": "advanced_websockets.md",
+   "answer_is_refusal": true,
+   "answer": "I don't know based on the documents.",
+   "citations": [],
+   "grounded": false,
+   "attempts": [
+    {
+     "citations": 0,
+     "rejected": []
+    }
+   ]
+  },
+  {
+   "id": "q29",
+   "type": "mixed",
+   "expected_doc": "tutorial_response-status-code.md",
+   "answer_is_refusal": false,
+   "answer": "This response is used when there is no content to return to the client, and so the response must not have a body.",
+   "citations": [
+    {
+     "doc": "tutorial_response-status-code.md",
+     "quote": "A special case is `204`, \"No Content\". This response is used when there is no content to return to the client, and so the response must not have a body."
+    }
+   ],
+   "grounded": true,
+   "attempts": [
+    {
+     "citations": 1,
+     "rejected": []
+    }
+   ]
+  },
+  {
+   "id": "q30",
+   "type": "mixed",
+   "expected_doc": "how-to_conditional-openapi.md",
+   "answer_is_refusal": false,
+   "answer": "You could disable OpenAPI (including the UI docs) by setting the environment variable `OPENAPI_URL` to the empty string, like:\n\n```console\n$ OPENAPI_URL= uvicorn main:app\n```\n\nThis will make the `/docs` and `/redoc` disappear as they are part of the OpenAPI UIs.",
+   "citations": [
+    {
+     "doc": "how-to_conditional-openapi.md",
+     "quote": "And then we use it when creating the `FastAPI` app.\n\nThen you could disable OpenAPI (including the UI docs) by setting the environment variable `OPENAPI_URL` to the empty string, like:"
+    }
+   ],
+   "grounded": true,
+   "attempts": [
+    {
+     "citations": 1,
+     "rejected": []
+    }
+   ]
+  },
+  {
+   "id": "q31",
+   "type": "mixed",
+   "expected_doc": "tutorial_query-params.md",
+   "answer_is_refusal": false,
+   "answer": "In the example above they have default values of `skip=0` and `limit=10`.",
+   "citations": [
+    {
+     "doc": "tutorial_query-params.md",
+     "quote": "In the example above they have default values of `skip=0` and `limit=10`."
+    }
+   ],
+   "grounded": true,
+   "attempts": [
+    {
+     "citations": 1,
+     "rejected": []
+    }
+   ]
+  },
+  {
+   "id": "q32",
+   "type": "mixed",
+   "expected_doc": "tutorial_query-params-str-validations.md",
+   "answer_is_refusal": false,
+   "answer": "Now that we have this `Annotated` where we can put more information (in this case some additional validation), add `Query` inside of `Annotated`, and set the parameter `max_length` to `50`:",
+   "citations": [
+    {
+     "doc": "tutorial_query-params-str-validations.md",
+     "quote": "Now that we have this `Annotated` where we can put more information (in this case some additional validation), add `Query` inside of `Annotated`, and set the parameter `max_length` to `50`:"
+    }
+   ],
+   "grounded": true,
+   "attempts": [
+    {
+     "citations": 0,
+     "rejected": []
+    },
+    {
+     "citations": 1,
+     "rejected": []
+    }
+   ]
+  },
+  {
+   "id": "q33",
+   "type": "mixed",
+   "expected_doc": "how-to_configure-swagger-ui.md",
+   "answer_is_refusal": false,
+   "answer": "The same way you could set the syntax highlighting theme with the key `",
+   "citations": [
+    {
+     "doc": "how-to_configure-swagger-ui.md",
+     "quote": "The same way you could set the syntax highlighting theme with the key `"
+    }
+   ],
+   "grounded": true,
+   "attempts": [
+    {
+     "citations": 1,
+     "rejected": []
+    }
+   ]
+  },
+  {
+   "id": "q34",
+   "type": "mixed",
+   "expected_doc": "tutorial_handling-errors.md",
+   "answer_is_refusal": false,
+   "answer": "Yes, the `detail` of an `HTTPException` can be a `dict`.",
+   "citations": [
+    {
+     "doc": "tutorial_handling-errors.md",
+     "quote": "When raising an `HTTPException`, you can pass any value that can be converted to JSON as the parameter `detail`, not only `str`."
+    }
+   ],
+   "grounded": true,
+   "attempts": [
+    {
+     "citations": 1,
+     "rejected": []
+    }
+   ]
+  },
+  {
+   "id": "q35",
+   "type": "mixed",
+   "expected_doc": "tutorial_extra-data-types.md",
+   "answer_is_refusal": true,
+   "answer": "I don't know based on the documents.",
+   "citations": [],
+   "grounded": false,
+   "attempts": [
+    {
+     "citations": 0,
+     "rejected": []
+    }
+   ]
+  },
+  {
+   "id": "q36",
+   "type": "mixed",
+   "expected_doc": "deployment_https.md",
+   "answer_is_refusal": true,
+   "answer": "I don't know based on the documents.",
+   "citations": [],
+   "grounded": false,
+   "attempts": [
+    {
+     "citations": 0,
+     "rejected": []
+    }
+   ]
+  },
+  {
+   "id": "q37",
+   "type": "unanswerable",
+   "expected_doc": null,
+   "answer_is_refusal": true,
+   "answer": "I don't know based on the documents.",
+   "citations": [],
+   "grounded": false,
+   "attempts": [
+    {
+     "citations": 0,
+     "rejected": []
+    }
+   ]
+  },
+  {
+   "id": "q38",
+   "type": "unanswerable",
+   "expected_doc": null,
+   "answer_is_refusal": true,
+   "answer": "I don't know based on the documents.",
+   "citations": [],
+   "grounded": false,
+   "attempts": [
+    {
+     "citations": 0,
+     "rejected": []
+    }
+   ]
+  },
+  {
+   "id": "q39",
+   "type": "unanswerable",
+   "expected_doc": null,
+   "answer_is_refusal": true,
+   "answer": "I don't know based on the documents.",
+   "citations": [],
+   "grounded": false,
+   "attempts": [
+    {
+     "citations": 0,
+     "rejected": []
+    }
+   ]
+  },
+  {
+   "id": "q40",
+   "type": "unanswerable",
+   "expected_doc": null,
+   "answer_is_refusal": true,
+   "answer": "I don't know based on the documents.",
+   "citations": [],
+   "grounded": false,
+   "attempts": [
+    {
+     "citations": 0,
+     "rejected": []
+    }
+   ]
+  }
+ ]
+}

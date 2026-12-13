@@ -36,6 +36,14 @@ def test_verify_rejects_wrong_document_and_tiny_quotes():
     assert not verify("30 days", "refunds.md", CHUNKS)
 
 
+def test_short_code_quotes_count_but_short_plain_words_do_not():
+    chunks = [{"document": "d.md", "text": "Use `.add_task()` or HTTPException in your application."}]
+    assert verify(".add_task()", "d.md", chunks)
+    assert verify("HTTPException", "d.md", chunks)
+    assert not verify("application.", "d.md", chunks)
+    assert not verify(".get_task()", "d.md", chunks)
+
+
 def test_real_citation_is_grounded():
     result = answer_question("how long?", CHUNKS, FakeLLM(reply(GOOD)))
     assert result["grounded"] and result["citations"] == [GOOD]
